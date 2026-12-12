@@ -145,3 +145,6 @@ body.t4-direct-ready .t4-direct-track{scrollbar-color:#cfc1d9 #ffffff12;}body.t4
 
 /* v18: actual flower colours in the primary footer symbol; keep its inherited box. */
 body.t4-refined .spt img.t2-footer-symbol.t4-realflower-symbol{filter:none!important;}
+
+/* v21: the adopted coloured flower also belongs to chapter/relief/mega symbols. */
+body.t4-refined .spt .t4-flower06-symbol{filter:none!important;}
