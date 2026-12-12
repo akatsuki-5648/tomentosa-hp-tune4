@@ -1,19 +1,21 @@
 {
-  "snapshot": "TUNE4-review-20261212-modern-transitions-v19",
-  "recordedAt": "2026-12-12 18:27:49 JST",
-  "status": "ヘッダー5場面の限定Native確認版。全頁スマホと花の別案は継続",
+  "snapshot": "TUNE4-review-20261212-mobile-performance-menu-v20",
+  "recordedAt": "2026-12-12 19:53:24 JST",
+  "status": "スマホ演出/通常条件の改善とハンバーガー確認版。CPU4xの滑らかさは未達、全48頁Nativeは継続。",
   "versions": {
-    "header": "2026.12.12.19",
-    "text": "2026.12.12.12",
-    "navigation": "API12/CSS03",
-    "growth": "11",
+    "header": "2026.12.12.20",
+    "text": "2026.12.12.17",
+    "navigation": "API12 / 基準CSS03 + mobileMenu03",
+    "growth": "12",
     "history": "08",
-    "rail": "03",
+    "rail": "04",
     "sectionScenes": "JS02/CSS03",
     "sideBands": "01",
     "directNavigation": "2026.12.12.04",
     "sceneTransitions": "2026.12.12.04 / WebGL",
-    "symbol": "実花色v18 / 同じ形・向き・204frame"
+    "symbol": "実花色v18 / 同じ形・向き・204frame",
+    "mediaVisibility": "01",
+    "mobileMenu": "03"
   },
   "pending": [
     "実WordPress/PHP",
@@ -21,57 +23,88 @@
     "問い合わせ送信処理"
   ],
   "verificationScope": "Nativeの特定場面と操作。状態/通知と目視を分離。全フレーム/全端末/全操作の完了ではない。",
-  "updatedAt": "2026-12-12 18:27:49 JST",
-  "baseline": "c6c206e135d5e9d2271b111590cacb4347663178",
+  "updatedAt": "2026-12-12 19:53:24 JST",
+  "baseline": "63c734d5a1c078c2eb6f38098a22260f1e278207",
   "update": {
     "scope": [
-      [
-        "0→1",
-        "rise",
-        "苗の縦の生長を樹冠へ渡す、奥行きと上昇面",
-        760
-      ],
-      [
-        "1→2",
-        "horizon",
-        "樹冠から乾燥地の水平線を中央から開く",
-        880
-      ],
-      [
-        "2→3",
-        "oblique",
-        "一枚の斜面で排煙へ切れよく渡す",
-        660
-      ],
-      [
-        "3→4",
-        "current",
-        "横流れの屈折を小さく使い水面へ",
-        840
-      ],
-      [
-        "4→0",
-        "focus",
-        "苗の位置を焦点に、輝度を使う柔らかな開口",
-        900
-      ]
+      {
+        "id": "P20-D01",
+        "state": "Native再現/修正後継続を確認",
+        "text": "390幅を保って高さ844→790で旧版はintro17.6ms→resize終了11875ms。v20は同条件でintroを継続。アドレスバー変化等との関係は経路であり本人の端末原因全体を確定しない。"
+      },
+      {
+        "id": "P20-D02",
+        "state": "実装/Native無取得を確認",
+        "text": "時間測定だけのintro.mp4を単調時計へ。背景動画は1個、原本の生長/筆書きと同じ11875ms＋650ms飛行を保持し、背景src/ポスターを着地後まで設定しない。"
+      },
+      {
+        "id": "P20-D03",
+        "state": "ファイルと全復号/限定画質比較",
+        "text": "SP9,310,113→3,717,093B（60.07%減）、PC32,323,752→10,248,575B（68.29%減）。同じ40秒/960コマ/24fps/無音。苗と洪水を同時に見比べた範囲で採用。全フレームの目視は別。"
+      },
+      {
+        "id": "P20-D04",
+        "state": "CPU原形と実装/必要回帰",
+        "text": "scrollWidth/clientWidthの繰返しと、同じ選択/章番号/textContent/class/playの更新を抑制。原文、字/行の進度式、5工程、元位置/写真履歴は保持。位置はまとめて読んでから書く。"
+      },
+      {
+        "id": "P20-D05",
+        "state": "Native実操作",
+        "text": "記事の実Play→画面外scrollY1508で0.235秒pause、戻りでresume。手動NativePause後の往復はpause保持。トップも画面外scrollY2370でpause。写真別層/メニューで隠れた再生0。"
+      },
+      {
+        "id": "P20-D06",
+        "state": "実装/実タブUIのNativeは未確認",
+        "text": "visibilitychange/pagehideで停止。IABを2タブ作っても両文書hidden=falseだったため、本物の非表示タブへなった検証とは扱わない。"
+      },
+      {
+        "id": "P20-D07",
+        "state": "機能欠落を与えた同頁でNative",
+        "text": "MediaQueryListの旧addListenerとIntl.Segmenter欠落に対応。検証頁でlegacy-listener-adapter/code-point-groups、31対象1593字/原文一致/エラー0。実Safari試験ではない。"
+      },
+      {
+        "id": "P20-D08",
+        "state": "Native実表示と実操作",
+        "text": "停止マークを1240以下のhamburgerへ、元menuを再利用。LPは同じ10行き先のsheet。停止は文字操作で保持。幅/媒体/入力を別々に扱う。"
+      },
+      {
+        "id": "P20-D09",
+        "state": "PHP配布原本の修正、実WP未確認",
+        "text": "旧Cocoonアダプタのis_front_page限定を、sptクラスを持つ所有固定頁/投稿へ。普通のWP頁/未印LPを勝手に対象へしない。実さくら/WP実行は未接続。"
+      }
     ],
-    "native": {
-      "PC": "1280×720指定、返却画像1265×712の5境界を全て目視。読み面は同じrect",
-      "SP390": "390×720/touch1/coarse、返却375×692の5境界を全て目視。実端末ではない",
-      "SP320": "320×720/touch1/coarse、最終FX04のriseを目視。返却305×686。停止650msでpaint6/upload7が変わらず",
-      "naturalCycle": "7.30秒への初期化後33.705秒の連続走行。1,2,3,4,0の5境界すべてarrived。334観測原形と11状態変化を別ファイルへ。全フレームの目視ではない",
-      "entry": "PC自然終了:navLogoArrived15159.5ms→backgroundStarted15865.9ms。SP390実SKIP:7748.3→8480.1ms。導入中は背景time0/paused/hero hiddenとopacity0",
-      "photos": "LAB0/FIELD1/FLOWER2/MOVIEの実clickとpressed1件、3写真の到着実画面を目視。photo入力のlocatorがY281へ自動スクロールしたことは本文位置不変と扱わない",
-      "stop": "実全体停止でfilmPausedtrue/FXnone。reduce emulationで同じ。OS設定は不操作",
-      "nav": "追従navの問い合わせを実click→contact到着、H1お問い合わせ/main.inertfalse/無音。送信操作なし"
+    "measure": {
+      "scope": "Windows Chromium Native、390×790/touch1、API-driven scroll往復4秒。通常条件は同じ経路の入場後。実指/全端末/全48頁のFPSではない。映像の24fpsとは別。",
+      "nativeCPU1": {
+        "durationMs": 4000,
+        "frames": 240,
+        "fps": 60,
+        "p50": 16.7,
+        "p95": 16.8,
+        "max": 16.8,
+        "over50": 0
+      },
+      "slowCPU4": {
+        "durationMs": 4000,
+        "frames": 99,
+        "fps": 24.75,
+        "p50": 33.4,
+        "p95": 66.7,
+        "max": 83.4,
+        "over50": 18,
+        "over100": 0,
+        "judgment": "全条件で滑らかという目標は未達。最終形/保証にしない。"
+      },
+      "raw": "Native/04_最終フレーム間隔の計測.json",
+      "profiles": "Native/02_CPUプロファイルの原形.json"
     },
     "pending": [
-      "実端末/iOS/Safari",
-      "WebGL非提供・context喪失の実環境動作",
-      "全48頁Nativeの継続部分",
-      "花の向き/微細面の別案の採用",
-      "公開配信v19のNative確認はGit後"
+      "CPU4xの滑らかさは未達",
+      "実端末/iOS/Safari/全旧API",
+      "実タブのhiddenへのUI切替",
+      "実さくら/Cocoon/PHP/フォーム送信",
+      "同時閲覧の負荷試験",
+      "全48頁の各本文Native/実アイコンのタブ枠/花の向き別案"
     ]
   },
   "priorSnapshotRecordedAt": "2026-12-12 13:30:43 JST"

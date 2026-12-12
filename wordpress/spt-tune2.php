@@ -6,7 +6,7 @@
  * Load it once from the existing functions.php.
  * This is prepared code: production WordPress execution is not yet verified.
  *
- * @version 2026.12.11.3
+ * @version 2026.12.12.20
  */
 
 if (!defined('ABSPATH')) {
@@ -20,17 +20,17 @@ if (class_exists('SPT_Tune2_Cocoon_Integration', false)) {
 final class SPT_Tune2_Cocoon_Integration
 {
     /**
-     * Only the static front page whose stored HTML contains the exact
-     * "spt" class token. A posts index, ordinary page, search, or 404 is excluded.
+     * Only the singular page/post whose stored HTML contains the exact
+     * "spt" class token. Ordinary content, archives, search and 404 stay excluded.
      */
     public static function is_target()
     {
-        if (is_admin() || !is_front_page() || !is_page()) {
+        if (is_admin() || (!is_page() && !is_single())) {
             return false;
         }
 
         $page = get_queried_object();
-        if (!($page instanceof WP_Post) || $page->post_type !== 'page') {
+        if (!($page instanceof WP_Post) || !in_array($page->post_type, array('page', 'post'), true)) {
             return false;
         }
 
@@ -84,7 +84,7 @@ final class SPT_Tune2_Cocoon_Integration
 
         $version = (string) apply_filters(
             'spt_tune2_asset_version',
-            '2026.12.11.3'
+            '2026.12.12.20'
         );
 
         $font_url = (string) apply_filters(
@@ -139,7 +139,7 @@ final class SPT_Tune2_Cocoon_Integration
         );
 
         /**
-         * Fires only on the qualified static front page, after the four
+         * Fires only on qualified TUNE4 singular page/post, after the four
          * original site/tune assets have been enqueued.
          *
          * Example additional layer dependencies:
