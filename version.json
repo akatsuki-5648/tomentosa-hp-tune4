@@ -1,9 +1,9 @@
 {
-  "snapshot": "TUNE4-review-20261212-purple-lockup",
-  "recordedAt": "2026-12-12 15:40:37 JST",
+  "snapshot": "TUNE4-review-20261212-translucent-lockup",
+  "recordedAt": "2026-12-12 15:47:26 JST",
   "status": "確認用スナップショット・制作継続",
   "versions": {
-    "header": "2026.12.12.12",
+    "header": "2026.12.12.13",
     "text": "2026.12.12.12",
     "navigation": "API12/CSS03",
     "growth": "11",
@@ -21,14 +21,15 @@
   ],
   "verificationScope": "Nativeの特定場面と操作。状態/通知と目視を分離。全フレーム/全端末/全操作の完了ではない。",
   "updatedAt": "2026-12-12 14:31:00 JST",
-  "baseline": "c0581fdb039f744e320560aafae8c3228a430ec1",
+  "baseline": "11c66377573bc7dcad9307446abb0edd9b191c55",
   "update": {
     "scope": [
-      "フッターと主ナビの紫色合わせ",
+      "フッターの紫を透過.68/.80で重ねる主ナビ",
       "照りのない濃紫SANSEI/左の終端シンボル",
       "右下社名と軽い影",
       "同一映像4秒/36秒の白黒比較",
-      "狭幅では映像下端で本文/操作を保持"
+      "狭幅では映像下端で本文/操作を保持",
+      "白台座/枠を外し細い紫縁でロゴを分ける"
     ],
     "comparison": "verification/v12-ink-comparison.html",
     "limitations": [
