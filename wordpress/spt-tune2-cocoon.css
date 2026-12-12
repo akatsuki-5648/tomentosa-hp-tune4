@@ -1,0 +1,74 @@
+/*
+ * Tune 2 / Cocoon wrapper only.
+ * Applied only when spt-tune2.php adds spt-tune2-page to the qualified front page.
+ * Keep site.css + tune.css intact. No body.home selectors.
+ */
+
+body.spt-tune2-page {
+  background: #f4f2f6;
+}
+
+body.spt-tune2-page #header-container,
+body.spt-tune2-page #navi,
+body.spt-tune2-page #footer,
+body.spt-tune2-page #sidebar,
+body.spt-tune2-page #content-top,
+body.spt-tune2-page #content-bottom,
+body.spt-tune2-page #main > .article > .article-header,
+body.spt-tune2-page #main > .article > .entry-title,
+body.spt-tune2-page #main > .article > .date-tags,
+body.spt-tune2-page #main > .article > .sns-share,
+body.spt-tune2-page #main > .article > .sns-follow,
+body.spt-tune2-page #main > .article > .author-info,
+body.spt-tune2-page #main > .article > .comment-area,
+body.spt-tune2-page #content .breadcrumb {
+  display: none;
+}
+
+body.spt-tune2-page #container,
+body.spt-tune2-page #content,
+body.spt-tune2-page #content-in,
+body.spt-tune2-page #main,
+body.spt-tune2-page #main > .article,
+body.spt-tune2-page #main > .article > .entry-content {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+body.spt-tune2-page #content-in {
+  display: block;
+}
+
+body.spt-tune2-page #main {
+  float: none;
+  flex: 1 1 auto;
+}
+
+body.spt-tune2-page #main > .article > .entry-content > .spt {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+body.spt-tune2-page .spt2-wp-news .spt2-news-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+body.spt-tune2-page .spt2-news-empty {
+  margin-block: 1rem;
+  padding: 1.25rem;
+  color: #403445;
+  background: #e4dee8;
+}
+
+/* The WP admin bar stays usable. Do not remove its root offset blindly. */

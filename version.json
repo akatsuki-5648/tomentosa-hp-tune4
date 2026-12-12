@@ -1,0 +1,22 @@
+{
+  "snapshot": "TUNE4-review-20261212",
+  "recordedAt": "2026-12-12 13:30:43 JST",
+  "status": "確認用スナップショット・制作継続",
+  "versions": {
+    "header": "2026.12.12.09",
+    "text": "2026.12.12.12",
+    "navigation": "API12/CSS03",
+    "growth": "11",
+    "history": "08",
+    "rail": "03",
+    "sectionScenes": "JS02/CSS03",
+    "sideBands": "01"
+  },
+  "pending": [
+    "中・狭幅のdirect-navは未接続の候補",
+    "実WordPress/PHP",
+    "実スマホ/Safari",
+    "問い合わせ送信処理"
+  ],
+  "verificationScope": "Nativeの特定場面と操作。状態/通知と目視を分離。全フレーム/全端末/全操作の完了ではない。"
+}

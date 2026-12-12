@@ -1,0 +1,1085 @@
+.entry-content>*,.mce-content-body>*,.article p,.demo .entry-content p,.article dl,.article ul,.article ol,.article blockquote,.article pre,.article table,.article .toc,.body .article,.body .column-wrap,.body .new-entry-cards,.body .popular-entry-cards,.body .navi-entry-cards,.body .box-menus,.body .ranking-item,.body .rss-entry-cards,.body .widget,.body .author-box,.body .blogcard-wrap,.body .login-user-only,.body .information-box,.body .question-box,.body .alert-box,.body .information,.body .question,.body .alert,.body .memo-box,.body .comment-box,.body .common-icon-box,.body .blank-box,.body .button-block,.body .micro-bottom,.body .caption-box,.body .tab-caption-box,.body .label-box,.body .toggle-wrap,.body .wp-block-image,.body .booklink-box,.body .kaerebalink-box,.body .tomarebalink-box,.body .product-item-box,.body .speech-wrap,.body .wp-block-categories,.body .wp-block-archives,.body .wp-block-archives-dropdown,.body .wp-block-calendar,.body .ad-area,.body .wp-block-gallery,.body .wp-block-audio,.body .wp-block-cover,.body .wp-block-file,.body .wp-block-media-text,.body .wp-block-video,.body .wp-block-buttons,.body .wp-block-columns,.body .wp-block-separator,.body .components-placeholder,.body .wp-block-search,.body .wp-block-social-links,.body .timeline-box,.body .blogcard-type,.body .btn-wrap,.body .btn-wrap a,.body .block-box,.body .wp-block-embed,.body .wp-block-group,.body .wp-block-table,.body .scrollable-table,.body .wp-block-separator,.body .wp-block,.body .video-container,.comment-area,.related-entries,.pager-post-navi,.comment-respond {
+                margin-bottom: 0em
+
+            }
+/* コーポレートサイト専用の背景設定 */
+.page-id-6, /* 会社概要 */
+.page-id-24, /* 建設事業 */
+.page-id-26, /* 環境整備事業 */
+.page-id-3, /* SDGs */
+.page-id-182, /* お問い合わせ */
+.page-id-18, /* 会社概要 */
+.page-id-20, /* 建設事業 */
+.page-id-22, /* 環境整備事業 */
+.page-id-305 { /* プライバシーポリシー */
+    background-color: #ffffff !important; /* 背景色を白に */
+}
+.page-id-472 {
+    background-color: #121212 !important;
+    
+}
+	/*1023px以下*/
+@media screen and (max-width: 1279px){
+  .header-container-in.hlt-top-menu { display:none; }
+	.mobile-header-menu-buttons { display: flex; bottom: auto; top: 0; }
+.header_seconds, .header_second {
+        top: 50px; /* モバイルナビゲーションの高さに合わせる */
+    }/*必要ならばここにコードを書く*/
+}
+/* 見出しリセット */
+/*見出しデザインリセット*/
+.article h2,
+.article h3,
+.article h4,
+.article h5,
+.article h6 {
+	color:initial;
+	background-color:initial;/*背景色リセット*/
+	border:initial;/*上下左右の枠線リセット*/
+	border-radius:initial;/*角の丸みリセット*/
+	
+	
+	
+}
+#navi .navi-in a:hover {
+background-color: transparent;
+
+}
+
+
+
+
+
+
+
+
+.article h1 {
+  background: #008000; /*背景色*/
+  padding: 0em;/*文字周りの余白*/
+  color: white;/*文字を白に*/
+  border-radius: 0.5em;/*角の丸み*/
+}
+/* スマートフォン用のスタイル */
+  /* PC用は通常表示 */
+
+
+#sp.bg-slider  { display:none; 
+
+} 
+	/*******************************
+トップページの説明のテキストスタイル
+********************************/
+#home_business > p.Text {
+    font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0.5px !important;
+    color: #6d6259 !important;
+}
+@media screen and (min-width: 980px) {
+	.ListLinkMenu li .Box .Text {
+       color: #6d6259;
+        font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;
+    }
+    #home_business > p.Text {
+	font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif !important;
+        font-size: 16px !important;
+        line-height: 1.5 !important;
+	color: #6d6259 !important;
+    }
+}
+@media screen and (max-width: 980px) {
+	.ListLinkMenu li .Box .Text {
+       color: #6d6259;
+        font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;
+    }
+    #home_business > p.Text {
+	font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif !important;
+        font-size: 1.25rem !important;
+        line-height: 1.7 !important;
+	color: #6d6259 !important;
+    }
+}
+@media screen and (max-width: 834px) {
+    .page-id-6 main.main, div.sidebar {
+        padding-right: 20px !important;
+        padding-left: 20px !important;
+        margin: 12px 0 !important;
+        border-width: 0 !important;
+    }
+}
+
+.l_footer .cont p span {
+    font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif !important;
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0.5px !important;
+    color: #6d6259 !important;
+}
+
+@media screen and (max-width: 767px) {
+    .l_footer .cont p span {
+        font-size: 0.875rem !important;
+    }
+}
+
+
+/*******************************
+指定した固定ページのみヘッダーロゴを変える
+********************************/
+.page-id-6 .logo > a img {
+visibility: hidden;
+}
+.page-id-6 .logo > a .site-name-text {
+display: inline-block;
+background: url("res/2024__05__logo_header-1.png") no-repeat;
+background-size: contain;
+background-position: center;
+}
+
+
+body.page-id-20 .article ul li,
+body.page-id-20 .article ol li {
+    margin: 0 !important; /* マージンを解除 */
+}
+body.page-id-22 .article ul li,
+body.page-id-22 .article ol li {
+    margin: 0 !important; /* マージンを解除 */
+}
+body.page-id-24 .article ul li,
+body.page-id-24 .article ol li {
+    margin: 0 !important; /* マージンを解除 */
+	
+}
+body.page-id-24 .article ul { list-style-type: none!important; }
+.content {
+margin-top: 360px ; 
+}
+
+
+.header_seconds,{background: url(res/2025__03_________.png) no-repeat;background-size: cover;display: flex;justify-content: center;align-items: center;}
+.header_seconds h1{color: #fff;font-family: 'ヒラギノ明朝 Pro W3','Hiragino Mincho Pro','HiraMinProN-W3','游明朝','Yu Mincho',serif;text-align: center;}
+.header_seconds, .header_second{background: url(../images/bg_header_second.jpg) no-repeat;background-size: cover;display: flex;justify-content: center;align-items: center;}
+.header_seconds, .header_second h1{color: #fff;font-family: 'ヒラギノ明朝 Pro W3','Hiragino
+Pro','HiraMinProN-W3','游明朝','Yu Mincho',serif;text-align: center;　
+	}
+/* ニュースアーカイブの背景色を白に */
+.news-archive {
+    background-color: #ffffff;
+}
+.single-news {
+    background-color: #ffffff;
+}
+.page-id-472 .main {
+
+    border: none !important; /* ボーダー削除 */
+
+}
+/* コーポレートサイト専用の背景設定 */
+.page-id-6, /* 会社概要 */
+.page-id-24, /* 建設事業 */
+.page-id-26, /* 環境整備事業 */
+.page-id-3, /* SDGs */
+.page-id-182, /* お問い合わせ */
+.page-id-18, /* 会社概要 */
+.page-id-20, /* 建設事業 */
+.page-id-22, /* 環境整備事業 */
+.page-id-305 { /* プライバシーポリシー */
+    background-color: #ffffff !important; /* 背景色を白に */
+}
+.page-id-472 {
+    background-color: #121212 !important;
+    
+}
+	/*1023px以下*/
+@media screen and (max-width: 1279px){
+  .header-container-in.hlt-top-menu { display:none; }
+	.mobile-header-menu-buttons { display: flex; bottom: auto; top: 0; }
+.header_seconds, .header_second {
+        top: 50px; /* モバイルナビゲーションの高さに合わせる */
+    }/*必要ならばここにコードを書く*/
+}
+/* 見出しリセット */
+/*見出しデザインリセット*/
+.article h2,
+.article h3,
+.article h4,
+.article h5,
+.article h6 {
+	color:initial;
+	background-color:initial;/*背景色リセット*/
+	border:initial;/*上下左右の枠線リセット*/
+	border-radius:initial;/*角の丸みリセット*/
+	
+	
+	
+}
+#navi .navi-in a:hover {
+background-color: transparent;
+
+}
+
+
+
+
+
+
+
+
+.article h1 {
+  background: #008000; /*背景色*/
+  padding: 0em;/*文字周りの余白*/
+  color: white;/*文字を白に*/
+  border-radius: 0.5em;/*角の丸み*/
+}
+/* スマートフォン用のスタイル */
+  /* PC用は通常表示 */
+
+
+#sp.bg-slider  { display:none; 
+
+} 
+	/*******************************
+トップページの説明のテキストスタイル
+********************************/
+#home_business > p.Text {
+    font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0.5px !important;
+    color: #6d6259 !important;
+}
+@media screen and (min-width: 980px) {
+	.ListLinkMenu li .Box .Text {
+       color: #6d6259;
+        font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;
+    }
+    #home_business > p.Text {
+	font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif !important;
+        font-size: 16px !important;
+        line-height: 1.5 !important;
+	color: #6d6259 !important;
+    }
+}
+@media screen and (max-width: 980px) {
+	.ListLinkMenu li .Box .Text {
+       color: #6d6259;
+        font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;
+    }
+    #home_business > p.Text {
+	font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif !important;
+        font-size: 1.25rem !important;
+        line-height: 1.7 !important;
+	color: #6d6259 !important;
+    }
+}
+@media screen and (max-width: 834px) {
+    .page-id-6 main.main, div.sidebar {
+        padding-right: 20px !important;
+        padding-left: 20px !important;
+        margin: 12px 0 !important;
+        border-width: 0 !important;
+    }
+}
+
+.l_footer .cont p span {
+    font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif !important;
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0.5px !important;
+    color: #6d6259 !important;
+}
+
+@media screen and (max-width: 767px) {
+    .l_footer .cont p span {
+        font-size: 0.875rem !important;
+    }
+}
+
+
+/*******************************
+指定した固定ページのみヘッダーロゴを変える
+********************************/
+.page-id-6 .logo > a img {
+visibility: hidden;
+}
+.page-id-6 .logo > a .site-name-text {
+display: inline-block;
+background: url("res/2026__03__logo_header-1.png") no-repeat;
+background-size: contain;
+background-position: center;
+}
+
+
+body.page-id-20 .article ul li,
+body.page-id-20 .article ol li {
+    margin: 0 !important; /* マージンを解除 */
+}
+body.page-id-22 .article ul li,
+body.page-id-22 .article ol li {
+    margin: 0 !important; /* マージンを解除 */
+}
+body.page-id-24 .article ul li,
+body.page-id-24 .article ol li {
+    margin: 0 !important; /* マージンを解除 */
+	
+}
+body.page-id-24 .article ul { list-style-type: none!important; }
+.content {
+margin-top: 360px ; 
+}
+
+
+
+/*******************************
+テーブル
+********************************/
+#a2,
+#construction_consulting a2,
+#business_deconstruct a2,
+ #company a2,
+#a2　{
+	font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;
+color: #524235;
+    font-weight: bold;}
+
+p.Text{color: #6d6259;}
+
+dl > div{border-bottom: 1px solid #e5e5e5;}
+dl dt{font-weight: bold;color: #524235;}
+dl dd{line-height: 1.5;}
+ dd {font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+    color: #6d6259;
+	 }
+.AreaMap{position: relative;width: 100%;overflow: hidden;}
+.AreaMap iframe{position: absolute;top: 0;left: 0;width: 100%;height: 100%;}
+
+@media screen and (max-width:767px) {
+
+    #company .Wrapper{padding-top: 35px;padding-bottom: 30px;}
+	#a2#construction_consulting a2,
+	#business_deconstruct a2,
+    #company a2{
+		font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;
+		font-size: 1.25rem;
+		color: #524235;
+    font-weight: bold;
+		text-align: left;
+		margin-bottom: 10px;}
+
+    dl > div{padding: 10px 0;}
+    dl dt{margin-bottom: 5px;}
+ dl {
+        font-size: 0.875rem;
+	 
+    }
+	 dd {
+color: #6d6259;
+		 font-size: 0.875rem;
+		   }
+    #access .Wrapper{padding-top: 30px;padding-bottom: 20px;}
+    #access .Wrapper .Box{padding-bottom: 20px;}
+    #access h2{margin-bottom: 18px;}
+    #access .Wrapper p.Text{font-size: 1rem;margin-bottom: 15px;}
+    .AreaMap{padding-top: 40.817%;height: 0;}
+
+}
+
+@media screen and (min-width:768px) {
+
+    #company .Wrapper{padding-top: 63px;padding-bottom: 60px;}
+	#a2#construction_consulting a2,
+	#business_deconstruct a2,
+    #company a2{
+		font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;
+color: #524235;
+    font-weight: bold;
+		margin-bottom: 20px;
+	font-size: 1.625rem;}
+
+    dl{border-top: 1px solid #e5e5e5;}
+    dl > div{display: flex;flex-wrap: wrap;align-items: center;}
+    dl dt{width: 130px;padding: 18px 0 17px 20px;}
+    dl dd{width: calc(100% - 130px);padding: 18px 20px 17px;}
+
+    #access .Wrapper{padding-top: 60px;padding-bottom: 80px;}
+    #access .Wrapper .Box{padding-bottom: 40px;}
+    #access h2{margin-bottom: 11px;}
+    #access .Wrapper p.Text{font-size: 1.125rem;line-height: 1.44;margin-bottom: 26px;}
+    .AreaMap{padding-top: 0%;height: 400px;}
+
+}
+
+.fz-18px {
+  font-size: initial;  /* 初期値に戻す */
+}
+
+.wp-admin-fz-18px .editor-styles-wrapper {
+  font-size: initial;  /* 初期値に戻す */
+}
+
+
+
+.article{
+	margin-bottom:0!important;
+}
+
+.footer {
+	margin-top: 0;
+}
+
+ .content-bottom {
+	 margin:0;
+}
+.article-header{
+	padding-left: 36px; /*左の内側余白調整*/
+	padding-right: 36px; /*右の内側余白調整*/
+}
+/* フルワイドカスタマイズここまで-------------------------------------- */
+/*******************************
+*bgswitcher
+********************************/
+#sp.bg-slider { display:none; }
+
+#pc.bg-slider {
+top: 0;
+width: 100vw;
+margin: 0 calc(50% - 50vw);
+position: absolute;
+height: 100vh;
+    background-size: cover;
+
+	}
+#pc.bg-slider {
+
+	height: calc(100vw * calc(780 / 1920));
+}
+
+.parent-element {
+    position: relative;
+}
+
+.header_seconds, .header_second {
+    position: absolute;  /* 必要に応じて relative や fixed に変更してください */
+    top: 60;
+    left: 0;
+    width: 100%;  /* コンテナの幅全体を使用 */
+    height: 300px;  /* コンテナの高さ全体を使用 */
+      /* 画像のURLは適宜書き換えてください */
+    background-size: cover;  /* 画像がコンテナに常にカバーするように */
+    background-position: top center;  /* 画像が常に中央に配置されるように */
+    margin: 0;  /* 外側の余白を無くす */
+}
+.header_seconds h1, .header_second h1 {
+    text-align: center; /* 中央揃え */
+    font-size: 2.875rem; /* フォントサイズの調整 */
+    margin: 0; /* マージンをゼロに */
+    padding: 0; /* パディングをゼロに */
+}
+.header_seconds h1 span, .header_second h1 span {
+    display: block; /* ブロックレベル要素にして次の行に */
+    font-size: 1.5625rem; /* スパンのフォントサイズ */
+}
+
+
+
+.text-overlay {color: #fff;font-family: 'ヒラギノ明朝 Pro W3','Hiragino Mincho Pro','HiraMinProN-W3','游明朝','Yu Mincho',serif;text-align: center;}
+/*834px以下*/
+
+.page-id-6 .content {
+margin-top:calc(100vw * calc(780 / 1920)); 
+}
+.content-in{
+     margin-bottom:0px;
+}
+.page-id-6 .header-container, .navi {
+    background-color: transparent;
+}
+
+
+/*ナビゲーションメニュー背景透明化*/
+.page-id-6 .mobile-header-menu-buttons {
+  background-color: transparent;
+	border: none;
+	box-shadow: none;
+	color: #ffffff;
+}
+/* ヘッダーモバイルボタンの文字色と背景色を変更 */
+.page-id-6 .mobile-menu-buttons .menu-icon {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+.page-id-6 .mobile-menu-buttons .menu-caption {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+.page-id-6 .menu-caption {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+.page-id-6 .mobile-menu-buttons {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+.page-id-6 .menu-icon {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+/* スクロール時のモバイルメニュー背景色と文字色を変更 */
+.page-id-6 .mobile-header-menu-buttons.scroll {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+.page-id-6 .mobile-header-menu-buttons.scroll .menu-icon,
+.page-id-6 .mobile-header-menu-buttons.scroll .menu-caption {
+  color: #000000 !important;
+}
+
+/* 他のCSSとの競合を避けるために追加 */
+.page-id-6 .mobile-header-menu-buttons {
+  background-color: transparent !important;
+  color: #ffffff !important;
+}
+
+.page-id-6 .mobile-header-menu-buttons .menu-icon,
+.page-id-6 .mobile-header-menu-buttons .menu-caption {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+/* 影響している設定の上書き */
+.page-id-6 img.site-logo-image {
+  visibility: visible !important;
+}
+
+/* 通常時のロゴ */
+.page-id-6 .mobile-header-menu-buttons .logo-menu-button img.site-logo-image {
+  display: block; /* 画像を表示 */
+  content: url('res/2024__05__logo_header.png'); /* 通常時のロゴ画像 */
+}
+
+/* スクロール時のロゴ */
+.page-id-6 .mobile-header-menu-buttons.scroll .logo-menu-button img.site-logo-image {
+  content: url('res/2024__05__logo_footer.png'); /* スクロール時のロゴ画像 */
+}
+/* 通常時のロゴ */
+.page-id-6 img.site-logo-image {
+  display: block; /* 画像を表示 */
+  content: url('res/2024__05__logo_header.png'); /* 通常時のロゴ画像 */
+}
+
+
+
+
+
+
+
+
+/* ナビを前面に */
+.mobile-menu-buttons .menu-caption,
+.mobile-menu-buttons .menu-icon {
+  color: #000000 !important;
+}
+
+.header-container, .navi {
+  z-index: 3;
+}
+
+.box {
+  z-index: 0;
+}
+
+.logo-menu-button.menu-button {
+  background: transparent !important;
+}
+
+
+
+.page-id-6 #navi ul li a {
+  color: #ffffff !important; /* メインメニューにポインタを置く前の文字色 */
+}
+/*セクション背景色*/
+.color-section-1{
+	background:#f9f6f3; /*カラーコードをここで設定*/
+}
+@media screen and (min-width:768px) and (max-width:1299px) {
+	.content {
+margin-top:240px; 
+}
+
+.header_seconds, .header_second  {height: 180px;}
+	.header_seconds h1, .header_second h1{font-size: 2.3rem;}
+	.header_seconds h1 span, .header_second h1 span{font-size: 1.25rem;}
+}
+/*834px以下*/
+@media screen and (max-width: 834px){
+ .header-container-in.hlt-top-menu { display:none; }
+	.mobile-header-menu-buttons { display: flex; bottom: auto; top: 0; }
+	/*必要ならばここにコードを書く*/
+
+	#home_business .ListLinkMenu {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+	.ListLinkMenu li .Box .Cont{padding: 36px 25px 0;}
+	.article h1 {
+padding-top: 35px;
+		padding-bottom: 35px;
+		margin-bottom: 23px;
+		font-size: 1.5rem;
+
+}}
+
+/*******************************
+カスタム投稿
+********************************/
+
+body.single-news .article h1 {
+    color: #524235 !important;
+    font-size: 1.625rem !important;
+    background-color: initial !important;
+    font-weight: bold !important;
+    padding: 0em !important;
+}
+
+@media screen and (min-width: 980px) {
+    body.single-news .article h1 {
+        font-size: 1.625rem !important;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    body.single-news .article h1 {
+        margin-bottom: 23px !important;
+        font-size: 1.25rem !important;
+    }
+}
+body.single-news .widget-entry-card {
+    font-size: inherit; /* フォントサイズを継承に */
+    position: static; /* positionをデフォルトに戻す */
+}
+
+
+
+/* リンク要素に対して相対位置指定を追加 */
+
+.page-id-6 .widget-entry-card {
+    font-size: inherit; /* フォントサイズを継承に */
+    position: static; /* positionをデフォルトに戻す */
+}
+
+.a-wrap  {
+    position: relative; /* これによって、子要素の絶対位置指定の基準点になります */
+    display: block; /* リンクがブロックレベル要素として振る舞うように設定 */
+    width: 100%; /* 全幅 */
+    height: 100%; /* 全高、コンテンツに応じて自動調整される */
+	box-sizing: border-box; /* パディングを含む全体のサイズを計算 */
+}
+
+/* ニュースラベルのスタイリングと位置指定 */
+.Category {
+    position: absolute; /* 絶対位置指定 */
+    top: 10px; /* 上から10pxの位置 */
+    right: 10px; /* 右から10pxの位置 */
+    background-color: #FF0000; /* 背景色 */
+    color: white; /* 文字色 */
+    padding: 5px 10px; /* パディング */
+    border-radius: 5px; /* 角の丸め */
+    font-size: 0.75rem; /* フォントサイズ */
+    text-transform: uppercase; /* 大文字表示 */
+    box-sizing: border-box; /* パディングとボーダーを含む計算 */
+    z-index: 10; /* 他の要素より前面に表示 */
+}
+
+.new-entry-card {
+    margin-bottom: 20px; /* 下に20pxのマージンを追加 */
+}
+
+/* 最後の記事のマージンを取り除く */
+.new-entry-cards .new-entry-card:last-child {
+    margin-bottom: 0;
+}
+.page-id-6 .widget-entry-cards .a-wrap {
+    padding: 22px 50px 15px 15px;
+    line-height: normal; /* または他の値にリセット */
+	background:#ffffff;
+	margin-bottom: 15px !important;
+    
+}
+
+
+.new-entry-card-news {
+    margin-right: 1.6%;
+	background:#f7f7f7
+}
+.widget-entry-card-news {
+    margin-top: 0 !important;
+    margin-left: 0;
+    float:left;
+}
+.taxonomy_genre_ribon .genre_icon {
+    display: inline-block;
+    margin: 0 5px 5px 5px;
+    padding: .3em .5em;
+    background: #ccc;
+    font-size: .7em;
+}
+.taxonomy_genre_ribon .genre_icon:first-child {
+    margin-left: 0;
+}
+/*******************************
+問い合わせ
+********************************/
+.contents_form em{color:#cc0000;position: absolute;top: 50%;transform: translateY(-50%);margin-left: 10px;}
+.contents_form form{display:inline;}
+.contents_form p.alert{margin-top:5px;}
+
+.contents_form table{width:100%;table-layout: fixed;border-top: 1px solid #e5e5e5;}
+.contents_form th,.contents_form td{padding:5px;}
+.contents_form th{width:200px;background-color:#f9f6f3;color: #524235;font-weight: bold;border-bottom: 1px solid #e5e5e5;position: relative;}
+.contents_form td{border-bottom:#e5e5e5 1px solid;}
+
+/** 注釈文言 **/
+.contents_form td .add{font-size:80%;}
+.Text.alert{margin-top: 10px;}
+
+/** 確認 **/
+.PrivacyLink{margin-bottom: 20px;}
+
+/** ボタン **/
+.come_btn input[type="submit"],.come_btn a{
+width:100%;padding:10px 0;display:block;text-align:center;background-color:#524235;border: 1px solid #524235;color: #fff;
+-webkit-border-radius: 5px; border-radius: 5px;height: 100%;font-weight: 600;max-width: 100%;
+-moz-transition: all 0.3s ease-in;-webkit-transition: all 0.3s ease-in;transition: all 0.3s ease-in;
+}
+.come_btn input[type="submit"]:hover{cursor:pointer;background-color:#fff;color:#524235;}
+
+.form_input_btn{margin:0 auto;}
+.come_btn{display: flex;align-items: center;flex-direction: row-reverse;}
+.come_btn a{text-decoration: none;}
+
+/** フォーム共通 ***/
+.contents_form form input{font-family: "HiraKakuProN W6","Droid Sans","Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;
+   max-width: 100%;width: 100%;}
+input.formtxt,textarea.formtxt,select.formtxt{border: 1px solid #cdcdcd;-webkit-border-radius: 5px;border-radius: 5px;width: 100%;}
+input.formtxt{padding:5px;height: 50px;padding: 0 5px 0 18px;font-size: 1rem;font-weight: normal;}
+textarea.formtxt{padding:7px;}
+::placeholder {color: #beb4ac;}
+
+.form_confirm_btn{margin: 0 -10px;}
+.form_confirm_btn form{width: 50%;height: 100%;padding: 0 10px;}
+.contents_form.comp .come_btn{height: 40px;justify-content: center;margin-top: 30px;}
+
+@media screen and (max-width:767px) {
+    .contents_form em,.contents_form th span{font-size: 0.8125rem;}
+    .contents_form .Wrapper{padding-top: 30px;padding-bottom: 40px;}
+    .contents_form th,.contents_form td{display: block;width: 100%;}
+    .contents_form td{padding: 10px 0 20px;}
+    .contents_form th span{margin-left: 10px;}
+    .contents_form tr:last-of-type td{border-bottom: none;}
+    .AreaForm{margin-top: 20px;}
+
+    .contents_form .conf td{padding-right: 5px;padding-left: 5px;}
+
+    .come_btn input[type="submit"],.come_btn a{font-size: 1rem;}
+    .come_btn input[type="submit"],.come_btn.back a{max-width: 300px;margin: 0 auto;}
+
+}
+
+@media screen and (min-width:768px) {
+
+    .contents_form em,.contents_form th span{font-size: 0.875rem;}
+    .contents_form th span{display: block;margin-top: 5px;}
+    .contents_form .Wrapper{padding-top: 72.5px;padding-bottom: 46px;}
+    .Text{line-height: 1.875;}
+    .contents_form th{width: 230px;padding: 20px 30px;font-size: 1.125rem;line-height: 1;vertical-align: middle;}
+    .contents_form tr:last-of-type th{vertical-align: top;}
+    .contents_form td{padding: 14px 20px;}
+
+    .contents_form .AreaForm{margin-top: 42.5px;}
+    .contents_form table{margin-bottom: 50px;}
+
+    .come_btn{height: 70px;}
+    .form_input_btn{width:300px;}
+    .come_btn input[type="submit"]{width:350px;font-size: 1.375rem;}
+    .come_btn input[type="submit"],.come_btn a{
+        width:300px;padding:10px 0;display:block;text-align:center;background-color:#524235;-webkit-border-radius: 5px; border-radius: 5px;
+        -moz-transition: all 0.3s ease-in;-webkit-transition: all 0.3s ease-in;transition: all 0.3s ease-in;
+    }
+    .form_confirm_btn{margin: 0 auto;max-width: 600px;}
+
+    .contents_form.comp .Text{text-align: center;}
+
+    .contents_form.comp .come_btn{height: 40px;justify-content: center;margin-top: 30px;}
+    .come_btn.back a{line-height: 20px;width: 150px;font-size: 0.9rem;}
+}
+
+@media screen and (min-width:768px) and (max-width:1080px) {
+
+}
+
+@media screen and (min-width:1081px) {
+
+}
+/*******************************
+SDGs
+********************************/
+
+#sdgs_about .Box figure.Img{width: 100%;}
+#sdgs_detail .Box figure.Img{width: 100%;}
+
+#sdgs_detail h3{color: #524235;font-weight: bold;}
+
+ul.Gallery{display: flex;flex-wrap: wrap;}
+ul.Gallery li{width: 50%;}
+ul.Gallery li figure{text-align: center;}
+ul.Gallery li figure figcaption{text-align: left;line-height: 1;color: #6d6259;position: relative;}
+ul.Gallery li figure figcaption::before{content: "";display: block;clip-path: polygon(0% 0%, 0% 100%, 100% 50%);
+position: absolute;left: 0;top: 0;background: #6d6259;}
+p.Text{color: #6d6259;}
+
+.Frame{background: #fff;}
+
+@media screen and (max-width:767px) {
+    figure{text-align: center;}
+
+    #sdgs_about .Wrapper{padding-top: 37px;padding-bottom: 28px;}
+    #sdgs_about h2{line-height: 1.55;margin-bottom: 30px;}
+    #sdgs_about h2 br{display: none;}
+
+    #sdgs_about .Box h3{font-size: 1.125rem;line-height: 1;font-weight: bold;margin-bottom: 12px;}
+    #sdgs_about .Box p.Text{font-size: 0.875rem;line-height: 1.71;}
+    #sdgs_about .Box figure.Img{margin-bottom: 20px;}
+
+    #sdgs_detail .Wrapper{padding-top: 30px;padding-bottom:40px;}
+    #sdgs_detail .Box{margin-bottom: 13px;}
+    #sdgs_detail h2{margin-bottom: 15px;line-height: 1;text-align: center;}
+    #sdgs_detail h3{font-size: 1.125rem;line-height: 1.2;margin-bottom: 6.5px;}
+    #sdgs_detail .Box figure.Img{margin: 10px 0;}
+    #sdgs_detail .Box p.Text{line-height: 1.68;}
+
+    .Frame{padding: 26px 20px 28px;}
+    ul.Gallery{margin: 15px -5px 0;}
+    ul.Gallery li{padding: 0 5px;}
+}
+
+@media screen and (min-width:768px) {
+
+    h2{text-align: center;}
+
+    #sdgs_about .Wrapper{padding-top: 77px;padding-bottom: 87px;}
+    #sdgs_about h2{line-height: 1.53;margin-bottom: 44px;}
+    #sdgs_about .Box,#sdgs_detail .Frame .Box{display: flex;}
+    #sdgs_about .Box > div{max-width: calc(100% - 285px);padding-left: 50px;}
+    #sdgs_about .Box figure.Img{max-width: 285px;}
+    #sdgs_about .Box h3{font-size: 1.125rem;line-height: 1;font-weight: bold;margin-bottom: 12px;}
+    #sdgs_about .Box p.Text{font-size: 0.875rem;line-height: 1.71;}
+
+    #sdgs_detail .Wrapper{padding-top: 70px;padding-bottom: 90px;}
+    #sdgs_detail .Box{margin-bottom: 13px;}
+    #sdgs_detail h2{margin-bottom: 30px;line-height: 1;}
+    #sdgs_detail h3{font-size: 1.375rem;line-height: 1;margin-bottom: 6.5px;}
+    #sdgs_detail .Box figure.Img{max-width: 320px;margin-left: 20px;}
+    #sdgs_detail .Box p.Text{line-height: 1.68;}
+   
+    .Frame{padding: 56px 38px 58px;}
+    ul.Gallery{margin: 33.5px -10px 0;}
+    ul.Gallery li{padding: 0 10px;}
+}
+
+@media screen and (max-width:979px) {
+
+}
+
+@media screen and (min-width:980px) {
+
+}
+@media screen and (min-width:768px) and (max-width:979px) {
+
+}
+
+@media screen and (min-width:1081px) {
+
+}
+/*768px以下*/
+@media screen and (max-width: 768px) {
+#pc.bg-slider {
+    background-image: none; /* 背景画像を非表示にする */
+    display: none;
+	top: 0;
+width: 0vw;
+margin: 0;
+height: 0vh;/* 要素を非表示にする */
+}  /* スマートフォンではPC用を非表示 */
+#pc.bg-slider { display: none !important; }    
+#sp.bg-slider {
+	top: 0;
+width: 100vw;
+margin: 0 calc(50% - 50vw);
+position: absolute;
+	height: 100vh;
+    background-size: cover;
+height: calc(100vw * calc(900 / 750));
+background-size: cover;
+}  /* スマートフォンではスマートフォン用を表示 */
+
+.page-id-6 .content {
+margin-top:calc(100vw * calc(900 / 750)); 
+}
+
+.page-id-6 .logo > a img {
+visibility: hidden;
+}
+.page-id-6 .logo > a img {
+visibility: hidden;
+}
+
+.page-id-6 img.site-logo-image{
+		visibility: hidden;
+	}
+
+.page-id-6 .logo-menu-button.menu-button{
+		background-image: url("res/2024__05__logo_header-1.png");
+		background-size: contain;
+background-position: center;
+	background-repeat: no-repeat;
+}
+.header_seconds, .header_second  {height: 120px;}
+	.header_seconds h1, .header_second h1{font-size: 22px;}
+	.header_seconds h1 span, .header_second h1 span{font-size: 12px;}
+.content {
+margin-top:180px; 
+}
+.ListLinkMenu li .Box .Text{ 
+	font-size: 0.875rem;
+	margin-bottom: 18px;
+	font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;align-content
+	}
+	.ListLinkMenu li .Box .Cont{padding: 36px 25px 0;
+	}
+	.ListLinkMenu li .Btn a {
+		font-family: -apple-system, BlinkMacSystemFont, "HiraKakuProN W6", Arial, Roboto, "Droid Sans", "Helvetica Neue", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", Hiragino Kaku Gothic ProN, Arial, "メイリオ", Meiryo, sans-serif;
+        border-radius: 17.5px;
+        max-width: 190px;
+        line-height: 1.5px;
+		        font-size: 0.875rem;
+    }
+
+
+/*480px以下*/
+@media screen and (max-width: 480px){
+  /*必要ならばここにコードを書く*/
+	#pc.bg-slider {
+        display: none; /* モバイルで要素を非表示にする */
+    }
+	.article h1 {
+padding-top: 35px;
+		padding-bottom: 35px;
+		margin-bottom: 23px;
+		font-size: 1.5rem;
+}}
+
+
+@media screen and (max-width: 480px) {
+    .article h1 {
+        padding-top: 35px;
+        padding-bottom: 35px;
+        margin-bottom: 23px;
+        font-size: 1.5rem;
+    }
+}
+	
+	
+	
+
+/* ↓↓ 2026-10-05 ここから下は「京都皇帝早生桐 LP への入口」の塊 ↓↓
+   ★このファイルは 913行目あたりの「@media screen and (max-width: 768px) {」が閉じられないまま終わっている（2026-10-05 実測：{ 286個・} 285個）。
+     そのまま足すと、下の決まりが全部「768px以下」の中に入ってしまうので、★ここで1つ閉じてから書く。
+     上の決まりの効き方は変わらない（ファイルの終わりで閉じていたのと同じ場所で閉じるだけ）。
+   ★次の空の決まり（.kklp-void）は、将来 上の閉じ忘れを直した時に、この「}」が余っても下が壊れないための身代わり。 */
+}
+.kklp-void{}
+
+/* ==========================================================================
+   京都皇帝早生桐 LP（/nae/・/sanrin/）への入口　2026-10-05
+   ・1280px以上（PCナビの時）：ヘッダーを追従／送ったら白地・黒文字・茶色ロゴ
+                              ロゴの隣に入口／ナビは右寄せ・1行固定
+   ・1279px以下（ハンバーガーの時）：画面下に追従する案内（ハンバーガーの中には入れない）
+   ★この塊より上の決まりは1文字も変えていない。外す時はこの塊を丸ごと消す
+   ========================================================================== */
+.kklp-bar{display:none}
+
+@media screen and (min-width:1280px){
+  /* --- 追従 ---
+     ★sticky は body の overflow-x:hidden のせいで効かない（実測）。fixed にして、抜けた60pxを入れ物の上の余白で埋める。
+     ★印 html.lp-hd-follow は javascript.js の末尾の塊が【ヘッダーが実際に出ている頁でだけ】付ける。
+       ヘッダーを消している頁（特設ページなど）には付かない＝そこでは何も変わらない。JS が動かない時も今まで通り。 */
+  html.lp-hd-follow #header-container{position:fixed;top:0;left:0;right:0;z-index:50;transition:background-color .35s ease,box-shadow .35s ease}
+  html.lp-hd-follow #container{padding-top:60px}
+  html.lp-hd-follow body.admin-bar #header-container{top:32px}
+  /* 頁の中の目次リンク（#fac-house・#toc1 など）で飛んだ先が、追従するヘッダーの下に潜らないように */
+  html.lp-hd-follow{scroll-padding-top:72px}
+  #header-container.lp-scrolled{background-color:#fff;box-shadow:0 1px 14px rgba(0,0,0,.10)}
+  /* トップ頁（透明＋白文字）だけ：送ったら反転 */
+  .page-id-6 #header-container.lp-scrolled #navi ul.menu-pc > li > a{color:#000 !important}
+  .page-id-6 #header-container.lp-scrolled img.site-logo-image{content:url('res/2024__05__logo_footer.png')}
+  .page-id-6 #header-container.lp-scrolled .logo > a .site-name-text{background-image:none}
+
+  /* --- ナビは右寄せ・1行固定・項目の左右の余白を詰める（入口の場所を空ける） --- */
+  #navi .navi-in > ul.menu-pc{justify-content:flex-end;flex-wrap:nowrap}
+  #navi .navi-in > ul.menu-pc > li > a{padding:0 .6em}
+
+  /* --- LP への入口（ロゴとナビの間）v2（2026-10-05 19時台・Hikârư「楕円に黒字のみ…ほかとデザインもあってない」で作り直し）
+         サイトの茶色（#524235）の角丸の札＋芽／山のアイコン。押す前は茶地に白字、乗せたら白地に茶字（サイトのボタンと同じ反転）。
+         トップ頁の一番上（透明なヘッダー）でだけ、白地に茶字へ反転して写真の上でも読めるようにする --- */
+  #navi .navi-in > ul.menu-pc > li.lp-cta{display:flex;align-items:center;height:60px;margin:0 0 0 8px}
+  #navi .navi-in > ul.menu-pc > li.lp-cta-first{margin-left:14px}
+  #navi .navi-in > ul.menu-pc > li.lp-cta-last{margin-right:auto}
+  #navi .navi-in > ul.menu-pc > li.lp-cta > a,
+  .page-id-6 #header-container #navi ul.menu-pc > li.lp-cta > a,
+  .page-id-6 #header-container.lp-scrolled #navi ul.menu-pc > li.lp-cta > a{display:inline-flex;align-items:center;height:38px;line-height:1;padding:0 11px 0 9px;border-radius:5px;border:1px solid #524235;background-color:#524235;color:#fff !important;font-size:13.5px;font-weight:700;letter-spacing:.06em;white-space:nowrap;box-shadow:0 8px 18px -12px rgba(40,28,20,.7);transition:background-color .3s ease,color .3s ease,border-color .3s ease,transform .3s ease}
+  #navi .navi-in > ul.menu-pc > li.lp-cta > a::before{content:"";flex:0 0 15px;width:15px;height:15px;margin-right:5px;background-color:#cfe0b0;-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat;transition:background-color .3s ease}
+  #navi .navi-in > ul.menu-pc > li.lp-cta-first > a::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22V11'/%3E%3Cpath d='M12 13.5C12 8.5 8.6 6 3.5 6c0 4.8 3 7.5 8.5 7.5z'/%3E%3Cpath d='M12 10.5c0-4 3.2-6.5 8.5-6.5 0 4.6-3.2 6.5-8.5 6.5z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22V11'/%3E%3Cpath d='M12 13.5C12 8.5 8.6 6 3.5 6c0 4.8 3 7.5 8.5 7.5z'/%3E%3Cpath d='M12 10.5c0-4 3.2-6.5 8.5-6.5 0 4.6-3.2 6.5-8.5 6.5z'/%3E%3C/svg%3E")}
+  #navi .navi-in > ul.menu-pc > li.lp-cta-last > a::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 20 9 7l4 7 3-4.5L22 20z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 20 9 7l4 7 3-4.5L22 20z'/%3E%3C/svg%3E")}
+  #navi .navi-in > ul.menu-pc > li.lp-cta > a:hover,
+  .page-id-6 #header-container.lp-scrolled #navi ul.menu-pc > li.lp-cta > a:hover{background-color:#fff;color:#524235 !important;transform:translateY(-1px)}
+  #navi .navi-in > ul.menu-pc > li.lp-cta > a:hover::before{background-color:#6f8f45}
+  .page-id-6 #header-container:not(.lp-scrolled) #navi ul.menu-pc > li.lp-cta > a{background-color:rgba(255,255,255,.95);border-color:rgba(255,255,255,.95);color:#524235 !important;box-shadow:0 10px 24px -12px rgba(0,0,0,.55)}
+  .page-id-6 #header-container:not(.lp-scrolled) #navi ul.menu-pc > li.lp-cta > a::before{background-color:#6f8f45}
+  .page-id-6 #header-container:not(.lp-scrolled) #navi ul.menu-pc > li.lp-cta > a:hover{background-color:transparent;border-color:#fff;color:#fff !important}
+  .page-id-6 #header-container:not(.lp-scrolled) #navi ul.menu-pc > li.lp-cta > a:hover::before{background-color:#fff}
+}
+
+@media screen and (max-width:1279px){
+  /* --- 画面下に追従する案内（LP の色） --- */
+  .kklp-bar{position:fixed;z-index:90;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:8px;box-sizing:border-box;padding:8px 8px 8px 18px;border-radius:999px;background:rgba(12,17,11,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 12px 32px -14px rgba(0,0,0,.6);animation:kklp-bar-in .7s .5s both}
+  .kklp-bar .kklp-bar__lead{flex:0 0 auto;margin:0;color:#ebe9df;font-size:12px;font-weight:700;letter-spacing:.12em;line-height:1.3;white-space:nowrap}
+  .kklp-bar a.kklp-bar__btn{flex:1 1 0;display:inline-flex;justify-content:center;align-items:center;min-height:44px;margin:0;padding:0 .5em;border-radius:999px;background:#b9c99a;color:#14200f !important;font-size:14px;font-weight:700;letter-spacing:.08em;line-height:1;text-decoration:none !important;white-space:nowrap}
+  .kklp-bar a.kklp-bar__btn:hover{background:#d7e3bd}
+  /* --- 一番下：案内がコピーライトに被らないよう、下に 78px 足す
+         ・フッターが在る頁＝フッターの帯（グラデーション）をそのまま下へ伸ばし、案内はその上に浮く
+         ・フッターを消している頁＝body の余白だけが残る（最後の行が案内に隠れない）
+         ★「html body」と書くのは、page-472.css・page-632.css の「body{padding:0}」が後から読まれても負けないため --- */
+  html body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+  #footer{padding-bottom:calc(8px + 78px + env(safe-area-inset-bottom));margin-bottom:calc(-78px - env(safe-area-inset-bottom))}
+  #footer .footer-bottom{padding-left:56px;padding-right:56px}
+  #go-to-top{bottom:calc(80px + env(safe-area-inset-bottom))}
+}
+@media screen and (max-width:359px){
+  .kklp-bar{padding-left:8px}
+  .kklp-bar .kklp-bar__lead{display:none}
+}
+@media screen and (min-width:600px) and (max-width:1279px){
+  .kklp-bar{left:auto;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));gap:10px;padding-left:22px}
+  .kklp-bar a.kklp-bar__btn{flex:0 0 auto;padding:0 1.5em}
+}
+@keyframes kklp-bar-in{from{transform:translateY(140%)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.kklp-bar{animation:none}}

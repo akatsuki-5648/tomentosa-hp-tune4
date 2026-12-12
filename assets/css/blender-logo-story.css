@@ -1,0 +1,53 @@
+/* ロゴ04だけの表示層。本文・ナビ・フッターの配置は変更しない。 */
+.spt-logo-v4 .spt-logo-brand{padding-left:58px!important;min-height:64px;position:relative;opacity:1!important;translate:none!important;animation:none!important}
+.spt-logo-v4 .spt-logo-brand .b-en,.spt-logo-v4 .spt-logo-brand .b-ja{display:block!important;width:max-content;max-width:none!important;margin:0!important;line-height:1!important}
+.spt-logo-v4 .spt-logo-brand .b-ja{margin-top:5px!important}
+.spt-logo-v4 .spt-logo-word,.spt-logo-v4 .spt-logo-latin,.spt-logo-v4 .spt-name-registration,.spt-logo-v4 .spt-name-kana{display:block;white-space:nowrap}
+.spt-logo-v4 .spt-logo-word{width:148px;height:28.46px}
+.spt-logo-v4 .spt-logo-latin{font:italic 500 9px/1 "Cormorant Garamond",serif;letter-spacing:.12em;margin-top:3px;color:inherit}
+.spt-logo-v4 .spt-name-registration{width:107px;height:11.65px;margin-bottom:2px}
+.spt-logo-v4 .spt-name-kana{width:194px;height:17.26px}
+.spt-logo-v4 .spt-logo-brand svg{display:block;width:100%;height:100%;overflow:visible}
+.spt-logo-v4 .spt-logo-visual{display:block;position:absolute;left:0;top:50%;width:54px;height:60px;transform:translateY(-50%);line-height:0;pointer-events:none}
+.spt-logo-v4 .spt-logo-visual img,.spt-logo-v4 .spt-logo-visual video{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:contain!important;max-width:none!important;transform:none!important;filter:none!important;border:0!important;border-radius:0!important;background:transparent!important}
+.spt-logo-v4 .spt-logo-visual video{visibility:hidden}.spt-logo-v4 .spt-logo-visual.has-video video{visibility:visible}.spt-logo-v4 .spt-logo-visual.has-video img{visibility:hidden}
+.spt-logo-v4 .t-hero~* .spt-logo-brand{filter:none}
+.spt-logo-v4 .spt:has(.t-hero) .site-head .spt-logo-brand svg{filter:brightness(0) invert(1)}
+.spt-logo-portal{position:fixed;inset:0;z-index:20000;pointer-events:none}
+.spt-logo-shade{position:absolute;inset:0;background:radial-gradient(ellipse at 44% 40%,#fff 24%,#f3f0ea 100%);pointer-events:auto}
+.spt-logo-portal .brand{z-index:3}
+.spt-logo-portal .brand .b-en,.spt-logo-portal .brand .b-ja{z-index:3}
+.spt-logo-portal .spt-logo-visual,.spt-logo-portal .spt-logo-word,.spt-logo-portal .spt-logo-latin,.spt-logo-portal .spt-name-registration,.spt-logo-portal .spt-name-kana{z-index:4}
+.spt-logo-portal .spt-logo-latin{margin:0;line-height:1;letter-spacing:.12em}
+.spt-logo-portal .spt-logo-word,.spt-logo-portal .spt-name-registration,.spt-logo-portal .spt-name-kana{margin:0}
+.spt-header-window{position:fixed;left:0;top:0;width:100%;height:100%;z-index:1;overflow:hidden;background:#21372d;pointer-events:none}
+.spt-header-window::after,.spt-header-film-host::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#14211f75,#162c2520 65%,#14211f15)}
+.spt-header-film-host{position:absolute;inset:0;z-index:3;visibility:hidden;pointer-events:none;overflow:hidden}
+.spt-header-film-host.is-ready{visibility:visible}
+.spt-header-film-host .spt-header-film,.spt-header-window .spt-header-film{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;max-width:none!important;border:0!important;border-radius:0!important;filter:none!important;transform:none!important;opacity:1!important}
+.spt-logo-controls{position:absolute;right:34px;bottom:30px;z-index:5;display:flex;gap:12px;pointer-events:auto}
+.spt-logo-controls button{border:1px solid #c8bdcd;border-radius:2px;color:#45364f;background:#fffffff0;padding:11px 18px;font:500 12px/1.5 sans-serif;letter-spacing:.08em;cursor:pointer}
+.spt-logo-controls button:hover{background:#eee7f0}.spt-logo-controls button:focus-visible,.spt-logo-replay:focus-visible,.spt-logo-studio button:focus-visible{outline:2px solid #9e82ae;outline-offset:4px}
+.spt-logo-replay{font:500 11px/1.5 sans-serif;letter-spacing:.08em;padding:7px 0;border:0;border-bottom:1px solid currentColor;background:none;color:inherit;cursor:pointer}
+.spt-logo-pending::before{content:"";position:fixed;inset:0;z-index:19999;background:#f5f2ed}
+.spt-logo-studio{position:fixed;left:18px;bottom:16px;z-index:20010;width:390px;max-width:calc(100vw - 36px);padding:14px 18px;background:#f6f3eff5;border:1px solid #bcb0c2;color:#45364f;font:12px/1.5 sans-serif;box-shadow:0 8px 30px #36204014;box-sizing:border-box}
+.spt-logo-studio h2{font-size:16px;margin:0 0 6px}.spt-logo-studio p{font-size:11px;margin:6px 0}.spt-logo-studio div{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.spt-logo-studio button{padding:6px 10px;background:white;color:#45364f;border:1px solid #bcb0c2;cursor:pointer;font:11px/1.4 sans-serif}.spt-logo-studio input{display:block;width:100%;accent-color:#79578b;margin:8px 0}.spt-logo-studio output{font:11px/1.6 monospace}
+@media(max-width:699px){.spt-logo-v4 .spt-logo-brand{padding-left:43px!important;min-height:57px}.spt-logo-v4 .spt-logo-visual{width:40px;height:48px}.spt-logo-v4 .spt-logo-word{width:126px;height:24.23px}.spt-logo-v4 .spt-logo-latin{font-size:7.8px;margin-top:2px}.spt-logo-v4 .spt-name-registration{width:92px;height:10.02px}.spt-logo-v4 .spt-name-kana{width:173px;height:15.39px}.spt-logo-controls{right:18px;bottom:24px;gap:9px}.spt-logo-controls button{padding:10px 13px;font-size:11px}.spt-logo-replay{font-size:10px}.spt-logo-studio{left:10px;bottom:10px;max-width:calc(100vw - 20px);padding:10px 12px}}
+@media(prefers-reduced-motion:reduce){.spt-logo-portal,.spt-logo-replay{display:none!important}}
+@media print{.spt-logo-portal,.spt-logo-replay,.spt-logo-studio,.spt-header-film-host{display:none!important}}
+
+.spt-logo-v4 .spt .spt-logo-studio h2{font:600 16px/1.4 sans-serif!important;margin:0 0 7px!important}.spt-logo-v4 .spt .spt-logo-studio button{display:inline-block!important;padding:7px 10px!important;border:1px solid #bcb0c2!important;background:white!important;color:#45364f!important;font:11px/1.4 sans-serif!important;cursor:pointer!important}.spt-logo-v4 .spt .spt-logo-studio p{font:11px/1.6 sans-serif!important;margin:6px 0!important}
+
+/* 文字03にあった演出中のメニュー前面表示を保持。位置・構造は変えない。 */
+.spt-logo-running .spt .menu-btn{z-index:20002!important;background:#ffffffb8!important;color:#45364f!important}
+@media(max-width:699px){.spt-logo-v4 .spt:has(.spt-logo-studio) .spt-logo-controls{top:92px;bottom:auto}}
+
+/* 文字一体05。原本の幹の端とSANSEIのSを同じ座標で接続する。 */
+.spt-logo-v5 .spt .brand.spt-logo-brand{padding:0!important;min-height:80px!important;height:80px!important;width:218px;overflow:visible}
+.spt-logo-v5 .spt-logo-brand .b-en,.spt-logo-v5 .spt-logo-brand .b-ja{position:absolute;inset:0;display:block!important;width:100%;height:100%;margin:0!important}
+.spt-logo-v5 .spt-logo-word{position:absolute;left:0;top:25px;width:150px;height:34.44976px}
+.spt-logo-v5 .spt-logo-visual{left:-6.829px;top:-7.855px;width:42px;height:42px;transform:none}
+.spt-logo-v5 .spt-name-registration{position:absolute;left:42px;top:5px;width:57px;height:13.9955px;margin:0}
+.spt-logo-v5 .spt-name-kana{position:absolute;left:0;top:62px;width:218px;height:17.46795px;margin:0}
+.spt-logo-v5 .spt-logo-latin{display:none}
+@media(max-width:699px){.spt-logo-v5 .spt .brand.spt-logo-brand{padding:0!important;min-height:80px!important;height:80px!important;width:218px}.spt-logo-v5 .spt-logo-word{width:150px;height:34.44976px}.spt-logo-v5 .spt-logo-visual{width:42px;height:42px}.spt-logo-v5 .spt-name-registration{width:57px;height:13.9955px}.spt-logo-v5 .spt-name-kana{width:218px;height:17.46795px}}

@@ -1,0 +1,58 @@
+/* チューン2追加層。現行チューンのレイアウト/8動作/スクロールCSSを保持。 */
+.spt .brand{position:relative;padding-left:34px;margin-left:-24px;}
+.spt .t2-brand-symbol{position:absolute;left:0;top:50%;width:25px;height:33px;object-fit:contain;transform:translateY(-50%);}
+.spt[data-page="top"]:not(.mega-on):not(.menu-open) .site-head:not(.is-scrolled) .t2-brand-symbol{filter:brightness(0) invert(1);}
+.spt .t2-brand-words{display:contents;}
+.spt .brand:focus-visible{outline:2px solid var(--plum);outline-offset:8px;}
+.spt-pre .t2-pre-symbol{position:absolute;left:50%;top:calc(50% - 190px);width:110px;height:135px;object-fit:contain;transform:translateX(-50%);filter:drop-shadow(0 12px 28px #bdabd35e);animation:t2-symbol-arrive 1.1s cubic-bezier(.22,.8,.2,1) both;}
+@keyframes t2-symbol-arrive{0%{opacity:0;clip-path:inset(100% 0 0);transform:translate(-50%,18px) rotateY(-45deg)}65%{opacity:1;clip-path:inset(0);transform:translate(-50%,-3px) rotateY(7deg)}100%{opacity:1;clip-path:inset(0);transform:translate(-50%,0) rotateY(0)}}
+.spt .t2-menu-art{position:absolute;right:-3vw;bottom:-8vh;width:min(48vw,650px);height:70vh;object-fit:contain;opacity:.12;filter:brightness(0) invert(1);pointer-events:none;z-index:0;transform:rotate(-12deg);transition:transform 1.3s var(--ease),opacity .7s;}
+.spt.menu-open .t2-menu-art{transform:rotate(0deg);opacity:.17;}.spt .menu-panel>.wrap,.spt .menu-panel>.menu-inner,.spt .menu-panel .dr-item,.spt .menu-panel .dr-small{position:relative;z-index:1;}
+.spt .t2-footer-symbol{width:65px;height:78px;object-fit:contain;filter:brightness(0) invert(1);margin-bottom:28px;}
+.spt .t2-hero-lumen{position:absolute;inset:0;pointer-events:none;z-index:1;background:radial-gradient(ellipse at 15% 5%,#bca4db4d,transparent 52%),radial-gradient(ellipse at 90% 75%,#dfc5ed36,transparent 45%);mix-blend-mode:soft-light;background-size:180% 160%;animation:t2-flower-light 15s ease-in-out infinite alternate;}
+@keyframes t2-flower-light{0%{background-position:0% 0%;opacity:.55}50%{background-position:50% 15%;opacity:.9}100%{background-position:100% 35%;opacity:.7}}
+.spt .t-hero h1 .ib{animation:t2-copy-reveal 1.35s cubic-bezier(.2,.7,.2,1) both;animation-delay:.15s;}
+.spt .t-hero h1 .ib:nth-child(2){animation-delay:.3s;}
+@keyframes t2-copy-reveal{from{clip-path:inset(0 0 100% 0);transform:translateY(16px)}to{clip-path:inset(0);transform:none}}
+.spt .t2-flow-hud{position:absolute;inset:auto clamp(18px,3vw,48px) 25px;display:flex;gap:clamp(12px,2vw,34px);justify-content:center;z-index:5;pointer-events:none;opacity:0;transition:opacity .4s;}
+.spt .t2-flow-hud.is-active{opacity:1;}.spt .t2-flow-point{font:14px var(--ff-min);color:#8b7a94;display:flex;align-items:center;gap:8px;white-space:nowrap;transition:color .45s,transform .45s;}
+.spt .t2-flow-point::before{content:'';width:7px;height:12px;display:block;background:#cdbbd6;border-radius:85% 0 85% 0;transform:rotate(25deg);transition:background .5s,transform .5s;}
+.spt .t2-flow-point.is-current{color:#4f3c61;transform:translateY(-2px);}.spt .t2-flow-point.is-current::before{background:#7d5d96;transform:rotate(25deg) scale(1.5);box-shadow:0 0 15px #b596cd8a;}.spt .t2-flow-point.is-past::before{background:#9d83ad;}
+@media(min-width:901px){
+.spt .l-prod figcaption:focus-visible{outline:none;color:var(--nasu);transform:translateX(10px);text-shadow:0 0 28px #bcacc533;}
+.spt .l-prod-sec:not(:has(figcaption:hover)):has(figcaption:focus) .l-prod figure .ph{opacity:0;}
+.spt .l-prod-sec:not(:has(figcaption:hover)) .l-prod figure:has(figcaption:focus) .ph{opacity:1;}
+.spt .l-prod-sec:not(:has(figcaption:hover)) .l-prod figure:has(figcaption:focus) .ph img{transform:scale(1);}
+}
+.spt .t-env-cols:focus-within .t-env-col{flex-grow:.72;}.spt .t-env-cols .t-env-col:focus-visible{flex-grow:1.9;outline:3px solid #d9c5ed;outline-offset:-8px;}
+.spt .t-env-col .in::before{content:'';display:block;width:20px;height:30px;background:linear-gradient(130deg,#f0e8f9,#b49bc9);border-radius:90% 0 90% 0;transform:rotate(22deg);margin-bottom:18px;opacity:.7;transition:transform .8s var(--ease),opacity .5s;}
+.spt .t-env-col:hover .in::before,.spt .t-env-col:focus-visible .in::before{transform:rotate(44deg);opacity:1;}
+.spt .t2-sheen{position:absolute;inset:0;pointer-events:none;z-index:2;background:radial-gradient(ellipse at var(--light-x,50%) var(--light-y,50%),#eadbf12e,transparent 55%);opacity:0;transition:opacity .6s;mix-blend-mode:screen;}
+.spt .ph:hover>.t2-sheen,.spt .t-feature-ph:hover>.t2-sheen,.spt .mega-ph:hover>.t2-sheen{opacity:1;}
+.spt .nc .nc-ph::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 25%,#e4d3ef25 45%,transparent 65%);transform:translateX(-110%);transition:transform 1s var(--ease);}
+.spt .nc:hover .nc-ph::after,.spt .nc:focus-visible .nc-ph::after{transform:translateX(100%);}
+.spt-cursor.is-link{border-radius:63% 37% 65% 35% / 38% 55% 45% 62%;box-shadow:0 0 26px #bcacc52b;}
+.spt .t2-chap-symbol{writing-mode:horizontal-tb;width:20px;height:25px;object-fit:contain;}
+@media(max-width:1240px){.spt .brand{padding-left:34px;margin-left:0;}.spt .t2-brand-symbol{width:25px;height:31px;}}
+@media(max-width:899px){.spt .t2-flow-hud{display:none;}.spt .t2-menu-art{width:70vw;right:-12vw;bottom:-9vh;opacity:.1;}.spt .t2-footer-symbol{width:48px;height:62px;}}
+@media(prefers-reduced-motion:reduce){.spt .t2-hero-lumen,.spt .t-hero h1 .ib,.spt-pre .t2-pre-symbol{animation:none;transform:none;clip-path:none;}.spt .t2-flow-hud{display:none;}.spt .t2-sheen{display:none;}}
+
+/* 独立レビュー：表示写真と選択・背景色・reduceを整合 */
+@media(min-width:901px){.spt .l-prod-sec:not(:has(figcaption:hover)):has(figcaption:focus) .l-prod figure:not(:focus-within) figcaption{color:rgba(40,33,41,.28);transform:none;}}
+.spt.menu-open .t2-brand-symbol{filter:brightness(0) invert(1);}
+@media(prefers-reduced-motion:reduce){.spt .t-env-col .in::before{transition:none!important;transform:rotate(22deg)!important;}.spt .nc .nc-ph::after{transition:none!important;transform:none!important;opacity:0;}}
+
+/* Native 390px：ロゴを足してもメニューを外へ押し出さない */
+@media(max-width:900px){.spt .site-head .brand{flex:1 1 auto;min-width:0;max-width:calc(100% - 58px);padding-left:32px;margin-left:0;}.spt .site-head .brand .b-en{white-space:normal;line-height:1.2;}.spt .site-head .brand .b-ja{white-space:normal;line-height:1.3;}.spt .site-head .menu-btn{flex:none;margin-left:auto;}.spt .site-head>.wrap{gap:12px;}}
+
+/* 立体モデルの同じ印を幕・メニュー・フッターへ渡す */
+.spt.t2-plus:not(.t2-show-notes) .kata-bar,.spt.t2-plus:not(.t2-show-notes) .kata-memo{display:none;}
+.spt-pre .t2-pre-symbol{width:160px;height:160px;top:calc(50% - 215px);filter:drop-shadow(0 15px 35px #c9afd44d);}
+.spt .t2-menu-art{filter:none;opacity:.45;}.spt.menu-open .t2-menu-art{opacity:.52;}
+.spt .mega .mega-in{position:relative;z-index:1;}.spt .t2-mega-sculpture{position:absolute;right:1%;top:-20%;height:140%;width:34%;object-fit:contain;opacity:.13;pointer-events:none;z-index:0;}
+.spt .t2-footer-symbol{width:120px;height:120px;filter:none;object-fit:contain;}
+.spt .t2-logo-motion{position:absolute;right:22px;bottom:16px;z-index:3;min-height:38px;border:0;background:#f4f2f6b3;color:#4f3a61;font-size:12px;padding:6px 10px;cursor:pointer;}.spt .menu-panel>.t2-logo-motion{background:#ffffff20;color:#f4f2f6;}
+@media(max-width:900px){.spt .t2-footer-symbol{width:88px;height:88px;}.spt .t2-menu-art{width:90vw;height:55vh;right:-20vw;bottom:0;}.spt .menu-panel>.t2-logo-motion{position:sticky;bottom:12px;float:right;margin:20px 18px;}}
+
+/* Native：メニュー内の背景動画は横スクロールを作らず切り抜く */
+.spt .menu-panel{overflow-x:hidden;}
