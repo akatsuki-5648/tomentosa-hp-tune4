@@ -1,9 +1,9 @@
 {
-  "snapshot": "TUNE4-review-20261212-smoke-navigation-v15",
-  "recordedAt": "2026-12-12 16:10:29 JST",
+  "snapshot": "TUNE4-review-20261212-white-logo-navigation-v16",
+  "recordedAt": "2026-12-12 16:21:42 JST",
   "status": "確認用スナップショット・制作継続",
   "versions": {
-    "header": "2026.12.12.13",
+    "header": "2026.12.12.16",
     "text": "2026.12.12.12",
     "navigation": "API12/CSS03",
     "growth": "11",
@@ -21,11 +21,11 @@
   ],
   "verificationScope": "Nativeの特定場面と操作。状態/通知と目視を分離。全フレーム/全端末/全操作の完了ではない。",
   "updatedAt": "2026-12-12 14:31:00 JST",
-  "baseline": "1ab138f7660399b28ee4d4bb1371a73ab12e7326",
+  "baseline": "00856abf3277f45ba6b3dc7599c42bf7d1840743",
   "update": {
     "scope": [
-      "単色ナビをalpha.52/blur10/saturate.65の透過スモークへ。子帯の重ね膜を撤去。",
-      "照りのない濃紫SANSEI/左の終端シンボル",
+      "濃色#26212cスモーク.64と白抜きナビ、スクロール後も同じ白。",
+      "ナビ内SANSEIを白文字の別Blender派生へ。導入の濃紫前景は保持。",
       "右下社名と軽い影",
       "同一映像4秒/36秒の白黒比較",
       "狭幅では映像下端で本文/操作を保持",
@@ -36,7 +36,8 @@
       "実端末/WP/Safari未確認",
       "書体は端末の楷書/教科書/明朝フォントへフォールバック"
     ],
-    "navCss": "fd87af236587"
+    "navCss": "916e0d27f83a",
+    "navLogo": "assets/brand/header100/logo-white-nav-v16.png"
   },
   "priorSnapshotRecordedAt": "2026-12-12 13:30:43 JST"
 }
