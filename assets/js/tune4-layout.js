@@ -13,7 +13,8 @@ function silent(){document.querySelectorAll('audio,video').forEach(function(v){v
 silent();new MutationObserver(silent).observe(document.documentElement,{subtree:true,childList:true});
 document.addEventListener('play',silent,true);document.addEventListener('volumechange',function(e){if(e.target.matches&&e.target.matches('audio,video')&&(!e.target.muted||e.target.volume!==0))silent();},true);
 var path=location.pathname.replace(/index\.html$/,'').replace(/\/$/,'')||'/';
-if(gnav)gnav.querySelectorAll('.gn').forEach(function(g){var links=Array.from(g.querySelectorAll('a[href]')),current=links.some(function(a){var u=new URL(a.href,location.href);var p=u.pathname.replace(/\/$/,'')||'/';return p!=='/'&&u.origin===location.origin&&(path===p||path.indexOf(p+'/')===0);});g.classList.toggle('t4-page-current',current);var a=g.querySelector('a.gn-top');if(a&&current)a.setAttribute('aria-current','page');});
+function markGlobalCurrent(){if(gnav)gnav.querySelectorAll('.gn').forEach(function(g){var links=Array.from(g.querySelectorAll('a[href]')),current=links.some(function(a){var u=new URL(a.href,location.href);var p=u.pathname.replace(/\/$/,'')||'/';return p!=='/'&&u.origin===location.origin&&(!u.hash||u.hash===location.hash)&&(path===p||path.indexOf(p+'/')===0);});g.classList.toggle('t4-page-current',current);var a=g.querySelector('a.gn-top');if(a&&current)a.setAttribute('aria-current','page');});}
+markGlobalCurrent();window.addEventListener('hashchange',markGlobalCurrent);
 var bar=document.createElement('div');bar.className='t4-contextbar is-off';bar.innerHTML='<div class="t4-context-inner"><button class="t4-outline-toggle" type="button" aria-expanded="false" aria-controls="t4-page-outline" aria-label="このページの目次">目次 <span aria-hidden="true">＋</span></button><span class="t4-page-position"><span class="t4-position-number"></span><span class="t4-position-label"></span></span><div class="t4-chapter-arrows"><button type="button" data-t4-prev aria-label="前の章へ">←</button><button type="button" data-t4-next aria-label="次の章へ">→</button></div></div><span class="t4-reading-progress" aria-hidden="true"></span><nav id="t4-page-outline" class="t4-page-outline" aria-label="このページの目次" inert></nav>';
 root.appendChild(bar);var toggle=bar.querySelector('.t4-outline-toggle'),outline=bar.querySelector('.t4-page-outline'),number=bar.querySelector('.t4-position-number'),label=bar.querySelector('.t4-position-label'),prev=bar.querySelector('[data-t4-prev]'),next=bar.querySelector('[data-t4-next]'),entries=[],active=0,signature='',raf=0,buildTimer=0,open=false;
 function closeOutline(returnFocus){open=false;bar.classList.remove('is-open');toggle.setAttribute('aria-expanded','false');outline.inert=true;if(returnFocus)toggle.focus({preventScroll:true});}
@@ -66,7 +67,7 @@ if(localDialog){
 collect();update();
 
 function initBridge(){
- var script=document.currentScript,base=new URL('../../',script?script.src:location.href),rows=[['paulownia/','京都皇帝早生桐'],['lab/','ラボと育苗'],['paulownia-project/','植林プロジェクト'],['environment/','環境への貢献'],['nae/','苗の販売'],['sanrin/','山林の販売'],['news/','お知らせ'],['guide/','Q&A'],['company/','会社概要'],['contact/','お問い合わせ']];
+ var script=document.currentScript,base=new URL('../../',script?script.src:location.href),rows=[['paulownia/','京都皇帝早生桐'],['lab/','ラボと育苗'],['paulownia-project/','植林プロジェクト'],['environment/','環境への貢献'],['nae/','苗の販売'],['sanrin/','山林の販売'],['news/','お知らせ'],['contact/#agency','代理店募集'],['company/','会社概要'],['contact/','お問い合わせ・Q&A']];
  var bar=document.createElement('div');bar.className='t4-site-bridge';var home=document.createElement('a');home.href=base.href;home.textContent='← 桐の事業案内へ';home.setAttribute('aria-label','株式会社SANSEIパウロウニア・トメントサのトップへ');var b=document.createElement('button');b.type='button';b.textContent='事業の案内 ＋';b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','t4-bridge-links');var nav=document.createElement('nav');nav.id='t4-bridge-links';nav.setAttribute('aria-label','桐の事業サイトの案内');nav.inert=true;rows.forEach(function(row){var a=document.createElement('a');a.href=new URL(row[0],base).href;a.textContent=row[1];nav.appendChild(a);});bar.append(home,b,nav);var motion=document.querySelector('.t4-motion-control');if(motion){var oldSlot=motion.parentElement;motion.classList.add('t4-bridge-motion');bar.insertBefore(motion,b);if(oldSlot&&oldSlot.classList.contains('t6-motion-slot')&&!oldSlot.children.length)oldSlot.hidden=true;}document.body.prepend(bar);document.body.classList.add('t4-bridge-page');
  function close(){bar.classList.remove('is-open');b.setAttribute('aria-expanded','false');nav.inert=true;}b.addEventListener('click',function(){var on=!bar.classList.contains('is-open');bar.classList.toggle('is-open',on);b.setAttribute('aria-expanded',String(on));nav.inert=!on;});document.addEventListener('click',function(e){if(!bar.contains(e.target))close();});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&bar.classList.contains('is-open')){close();b.focus({preventScroll:true});}});
  document.querySelectorAll('audio,video').forEach(function(v){v.muted=true;v.volume=0;});window.SptTune4Nav={getState:function(){return{version:'2026.12.12.11',bridge:true,globalLinks:rows.length,menuOpen:bar.classList.contains('is-open'),viewport:{width:innerWidth,height:innerHeight},allMediaMuted:Array.from(document.querySelectorAll('audio,video')).every(function(v){return v.muted;})};}};
@@ -662,3 +663,166 @@ window.SptTune4PhotoHistory={version:'2026.12.12.08',getState:function(){return{
   window.SptTune4SectionScenes={version:VERSION,getState:function(){return {version:VERSION,route:route,count:entries.length,missing:missing.slice(),paused:document.body.classList.contains('t4-paused'),reduced:matchMedia('(prefers-reduced-motion: reduce)').matches,entries:entries.map(function(e){return {selector:e.selector,motif:e.motif,meaning:e.meaning,art:e.layer.isConnected,rect:e.element.getBoundingClientRect().toJSON()};})};},destroy:function(){entries.forEach(function(e){e.layer.remove();e.element.classList.remove('t4-scene-section');e.element.removeAttribute('data-t4-scene');});entries=[];delete window.SptTune4SectionScenes;}};
 })();
 /* T4_SECTION_SCENES_BUNDLE_END */
+
+/* T4_DIRECT_NAV_BUNDLE_BEGIN */
+/* TUNE4 independent direct-navigation candidate v2026.12.12.04.
+ * Existing routes/actions are read from the current document. No new overlay,
+ * history mutation, media, main-content rewrite, or global scroll handler.
+ */
+(function () {
+  'use strict';
+  if (window.SptTune4DirectNav) return;
+  var version='2026.12.12.04', body=document.body;
+  var root=document.querySelector('.spt');
+  var head=root&&root.querySelector('.site-head');
+  var sourceNav=root&&root.querySelector('.gnav');
+  var bridge=!head&&document.querySelector('.t4-site-bridge');
+  var sourceMotion=document.querySelector('.t4-motion-control');
+  var host=head||bridge, wrap=head&&head.querySelector(':scope > .wrap');
+  var ready=false, active=false, destroyed=false, listeners=[], observers=[], created=[], groups=[];
+  var modeQuery=matchMedia('(max-width:1240px)');
+  var oldHeadVar=body.style.getPropertyValue('--t4-direct-head-h');
+  var oldContextVar=body.style.getPropertyValue('--t4-direct-context-h');
+  var lastHeight='', raf=0, missing=[];
+  if (!host||!sourceMotion||(head&&(!wrap||!sourceNav))) {
+    window.SptTune4DirectNav={version:version,getState:function(){return {version:version,ready:false,missing:['header/navigation or existing motion control']};},destroy:function(){delete window.SptTune4DirectNav;}};
+    return;
+  }
+  function listen(el,type,fn,options){el.addEventListener(type,fn,options);listeners.push(function(){el.removeEventListener(type,fn,options);});}
+  function canonical(a){return a&&new URL(a.href,location.href).pathname.replace(/index\.html$/,'').replace(/\/$/,'');}
+  function routeLink(a,label,en){return {source:a,label:label||a.textContent.trim(),en:en||'',href:a.getAttribute('href')};}
+  var sourceMenu=root&&root.querySelector('.menu-panel');
+  var originalLinks=Array.from((sourceMenu||bridge||root||document).querySelectorAll('a[href]'));
+  var company=originalLinks.find(function(a){return /\/company$/.test(canonical(a));});
+  var contact=head?head.querySelector('.head-cta'):originalLinks.find(function(a){return /\/contact$/.test(canonical(a))&&!new URL(a.href,location.href).hash;});
+  var logoAction=(sourceMenu||document).querySelector('.t2-logo-motion');
+  var sourceRoutes=[];
+  if(head){
+    Array.from(sourceNav.querySelectorAll('.gn')).forEach(function(g){
+      var top=g.querySelector('.gn-top'),ja=g.querySelector('.gn-ja'),en=g.querySelector('.gn-en');
+      if(!top)return;
+      var label=ja?ja.textContent.trim():top.textContent.trim();
+      if(top.matches('a[href]'))groups.push({label:label,links:[routeLink(top,label,en&&en.textContent.trim())]});
+      else{
+        var rows=Array.from(g.querySelectorAll('.mega a[href]')).map(function(a){
+          var same=originalLinks.find(function(x){return canonical(x)===canonical(a)&&x.textContent.trim().length<24;});
+          var h=a.querySelector('h2,h3,h4');
+          return routeLink(a,same?same.textContent.trim():h?h.textContent.trim():a.textContent.trim());
+        });
+        groups.push({label:label,links:rows,sales:true});
+      }
+    });
+    if(groups.length!==7)missing.push('expected seven current categories including agency');
+    if(company)groups.push({label:company.textContent.trim(),links:[routeLink(company)],utility:true});else missing.push('company route');
+  }else{
+    var bnav=bridge.querySelector('nav');
+    if(!bnav)missing.push('bridge routes');
+    else Array.from(bnav.querySelectorAll('a[href]')).forEach(function(a){groups.push({label:a.textContent.trim(),links:[routeLink(a)],utility:true});});
+  }
+  if(!contact)missing.push('contact route');
+  var saleRoutes=groups.reduce(function(a,g){return a.concat(g.links.filter(function(l){return /\/(nae|sanrin)$/.test(canonical(l.source));}));},[]);
+  if(saleRoutes.length!==2)missing.push('two sales routes');
+  if(missing.length){window.SptTune4DirectNav={version:version,getState:function(){return{version:version,ready:false,missing:missing};},destroy:function(){delete window.SptTune4DirectNav;}};return;}
+  var legacyButton=root&&root.querySelector('.menu-btn');
+  if(legacyButton&&root.classList.contains('menu-open'))legacyButton.click();
+  var rail=document.createElement('nav');rail.hidden=true;rail.className='t4-direct-rail';rail.setAttribute('aria-label','サイトの案内');
+  var prev=document.createElement('button'),next=document.createElement('button');
+  prev.type=next.type='button';prev.className='t4-direct-arrow t4-direct-prev';next.className='t4-direct-arrow t4-direct-next';
+  prev.textContent='←';next.textContent='→';prev.setAttribute('aria-label','前の行き先を表示');next.setAttribute('aria-label','次の行き先を表示');
+  var track=document.createElement('div');track.className='t4-direct-track';track.tabIndex=0;track.setAttribute('aria-label','横に送れるサイトの案内');
+  var items=document.createElement('div');items.className='t4-direct-items';track.appendChild(items);rail.append(prev,track,next);
+  var anchors=[],stops=[];
+  var page=location.pathname.replace(/index\.html$/,'').replace(/\/$/,'');
+  groups.forEach(function(g){
+    var group=document.createElement('div');group.className='t4-direct-group'+(g.sales?' t4-direct-sales':'')+(g.utility?' t4-direct-utility':'');
+    if(g.sales){var cap=document.createElement('span');cap.className='t4-direct-group-label';cap.textContent=g.label;group.setAttribute('role','group');group.setAttribute('aria-label',g.label);group.appendChild(cap);}
+    var links=document.createElement('div');links.className='t4-direct-links';group.appendChild(links);
+    g.links.forEach(function(l){
+      var a=document.createElement('a');a.className='t4-direct-link';a.setAttribute('href',l.href);
+      var ja=document.createElement('span');ja.className='t4-direct-ja';ja.textContent=l.label;a.appendChild(ja);
+      if(l.en){var en=document.createElement('span');en.className='t4-direct-en';en.textContent=l.en;a.appendChild(en);}
+      if(canonical(l.source)===page&&(!new URL(l.source.href).hash||new URL(l.source.href).hash===location.hash))a.setAttribute('aria-current','page');
+      links.appendChild(a);anchors.push(a);stops.push(a);sourceRoutes.push({label:l.label,href:l.source.href});
+    });items.appendChild(group);
+  });
+  function proxy(source,cls){var b=document.createElement('button');b.type='button';b.className=cls;listen(b,'click',function(){source.click();syncActions();});return b;}
+  var motion=proxy(sourceMotion,'t4-direct-motion');motion.hidden=true;
+  var logo=logoAction&&proxy(logoAction,'t4-direct-logo-action');
+  if(logo){items.appendChild(logo);stops.push(logo);}
+  function syncActions(){
+    var paused=body.classList.contains('t4-paused')||sourceMotion.getAttribute('aria-pressed')==='true';
+    motion.textContent=paused?'▶':'Ⅱ';motion.setAttribute('aria-pressed',String(paused));motion.setAttribute('aria-label',paused?'全体の動きを再開':'全体の動きを止める');motion.title=motion.getAttribute('aria-label');
+    if(logo){var on=logoAction.getAttribute('aria-pressed')==='true';logo.textContent=on?'ロゴの動きを再開':'ロゴの動きを止める';logo.setAttribute('aria-pressed',String(on));}
+  }
+  if(bridge){
+    wrap=document.createElement('div');wrap.hidden=true;wrap.className='t4-direct-brand';
+    var oldHome=bridge.querySelector('a[href]'),home=oldHome.cloneNode(true);home.className='t4-direct-home';wrap.appendChild(home);
+    var ask=contact.cloneNode(true);ask.className='t4-direct-contact';ask.textContent='お問い合わせ';wrap.appendChild(ask);bridge.appendChild(wrap);created.push(wrap);
+  }
+  wrap.appendChild(motion);host.appendChild(rail);created.push(motion,rail);
+  body.classList.add('t4-direct-installed');ready=true;syncActions();
+  function restoreVariables(){
+    if(oldHeadVar)body.style.setProperty('--t4-direct-head-h',oldHeadVar);else body.style.removeProperty('--t4-direct-head-h');
+    if(oldContextVar)body.style.setProperty('--t4-direct-context-h',oldContextVar);else body.style.removeProperty('--t4-direct-context-h');
+  }
+  function applyMode(){
+    if(destroyed)return;
+    var on=modeQuery.matches,focused=document.activeElement;
+    if(active===on){schedule();return;}
+    var focusedNew=rail.contains(focused)||focused===motion;
+    var focusedOriginal=head&&(sourceNav.contains(focused)||focused===legacyButton||focused===head.querySelector('.t4h100-motion-proxy'));
+    active=on;rail.hidden=!on;motion.hidden=!on;if(bridge)wrap.hidden=!on;
+    body.classList.toggle('t4-direct-ready',on);body.classList.toggle('t4-direct-bridge',!!bridge&&on);lastHeight='';
+    if(!on){restoreVariables();if(focusedNew){var safe=head?head.querySelector('.brand'):oldHome;if(safe)safe.focus({preventScroll:true});}}
+    else if(focusedOriginal){requestAnimationFrame(function(){if(active&&!destroyed){var target=anchors.find(function(a){return a.hasAttribute('aria-current');})||anchors[0];if(target){target.focus({preventScroll:true});reveal(target,true);}}});}
+    schedule();
+  }
+  function behavior(){return body.classList.contains('t4-paused')||matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth';}
+  function reveal(el,instant){
+    var r=el.getBoundingClientRect(),t=track.getBoundingClientRect(),delta=r.left<t.left+6?r.left-t.left-6:r.right>t.right-6?r.right-t.right+6:0;
+    if(delta)track.scrollTo({left:track.scrollLeft+delta,behavior:instant?'instant':behavior()});
+  }
+  function move(dir){
+    var t=track.getBoundingClientRect(),ordered=dir>0?stops:stops.slice().reverse();
+    var el=ordered.find(function(x){var r=x.getBoundingClientRect();return dir>0?r.right>t.right-5:r.left<t.left+5;});
+    if(!el)return;
+    var r=el.getBoundingClientRect(),delta=dir>0?r.left-t.left-6:r.right-t.right+6;
+    if(dir>0&&delta<1)delta=r.right-t.right+6;
+    if(dir<0&&delta>-1)delta=r.left-t.left-6;
+    track.scrollTo({left:track.scrollLeft+delta,behavior:behavior()});
+  }
+  function edges(){var max=Math.max(0,track.scrollWidth-track.clientWidth);prev.disabled=track.scrollLeft<1;next.disabled=track.scrollLeft>max-1;}
+  function layout(){
+    raf=0;if(destroyed||!active)return;
+    var full=rail.clientWidth-16,need=items.scrollWidth>full+1;
+    rail.classList.toggle('has-overflow',need);edges();
+    var hh=Math.ceil(host.getBoundingClientRect().height),ch=document.querySelector('.t4-contextbar');
+    body.style.setProperty('--t4-direct-context-h',(ch?Math.ceil(ch.getBoundingClientRect().height):0)+'px');
+    if(hh+'px'!==lastHeight){lastHeight=hh+'px';body.style.setProperty('--t4-direct-head-h',lastHeight);}
+    var focus=document.activeElement;if(track.contains(focus)&&focus!==track)reveal(focus,true);
+  }
+  function schedule(){if(!raf)raf=requestAnimationFrame(layout);}
+  listen(prev,'click',function(){move(-1);});listen(next,'click',function(){move(1);});
+  listen(track,'scroll',edges,{passive:true});listen(track,'focusin',function(e){if(e.target!==track)reveal(e.target,true);});
+  listen(track,'keydown',function(e){if(e.target!==track)return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();move(e.key==='ArrowRight'?1:-1);}else if(e.key==='Home'||e.key==='End'){e.preventDefault();track.scrollTo({left:e.key==='Home'?0:track.scrollWidth,behavior:behavior()});}});
+  listen(window,'resize',schedule);
+  if(modeQuery.addEventListener)listen(modeQuery,'change',applyMode);
+  else {modeQuery.addListener(applyMode);listeners.push(function(){modeQuery.removeListener(applyMode);});}
+  if('ResizeObserver'in window){var ro=new ResizeObserver(schedule);ro.observe(host);ro.observe(rail);ro.observe(items);observers.push(ro);}
+  var mo=new MutationObserver(function(){syncActions();});mo.observe(sourceMotion,{attributes:true,attributeFilter:['aria-pressed']});mo.observe(body,{attributes:true,attributeFilter:['class']});if(logoAction)mo.observe(logoAction,{attributes:true,attributeFilter:['aria-pressed']});observers.push(mo);
+  applyMode();requestAnimationFrame(function(){if(destroyed||!active)return;var current=anchors.find(function(a){return a.hasAttribute('aria-current');});if(current)reveal(current,true);edges();});
+  if(document.fonts)document.fonts.ready.then(function(){if(!destroyed)schedule();});
+  window.SptTune4DirectNav={version:version,getState:function(){return {
+    version:version,ready:ready,active:active,mode:active?'direct-rail':'existing-desktop',bridge:!!bridge,categoryCount:head?7:null,sales:saleRoutes.map(function(x){return x.source.href;}),routes:sourceRoutes,
+    contact:contact.href,company:company&&company.href,hasLogoAction:!!logo,paused:body.classList.contains('t4-paused'),
+    viewport:{width:innerWidth,height:innerHeight},header:host.getBoundingClientRect().toJSON(),headVariable:getComputedStyle(body).getPropertyValue('--t4-head-h'),
+    rail:{left:track.scrollLeft,width:track.clientWidth,total:track.scrollWidth,overflow:rail.classList.contains('has-overflow'),prevDisabled:prev.disabled,nextDisabled:next.disabled},
+    menuDisplay:legacyButton?getComputedStyle(legacyButton).display:null,missing:missing.slice(),
+    targets:stops.map(function(a){return {label:a.textContent,href:a.href||null,rect:a.getBoundingClientRect().toJSON()};})
+  };},destroy:function(){
+    if(destroyed)return;destroyed=true;cancelAnimationFrame(raf);listeners.forEach(function(f){f();});observers.forEach(function(o){o.disconnect();});created.reverse().forEach(function(e){e.remove();});
+    body.classList.remove('t4-direct-ready','t4-direct-bridge','t4-direct-installed');restoreVariables();
+    ready=false;delete window.SptTune4DirectNav;
+  }};
+})();
+/* T4_DIRECT_NAV_BUNDLE_END */

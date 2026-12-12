@@ -57,3 +57,12 @@ body.t4-refined .spt>.t4h100-intro.has-layers43>.t4h100-intro-video,body.t4-refi
 
 /* v08: the intro owns the whole viewport, including the otherwise reserved scrollbar gutter. */
 html.spt-logo-running{scrollbar-gutter:auto!important;}
+
+/* v10: finish the foreground logo flight before unlocking the environmental film. */
+.t4h100-intro.is-docking,.t4h100-intro.is-docking .spt-layers43{background:transparent!important;}
+.t4h100-intro .spt-layers43__background,.t4h100-intro .spt-layers43__veil{transition:opacity .2s ease;}
+.t4h100-intro.is-docking .spt-layers43__background,.t4h100-intro.is-docking .spt-layers43__veil,.t4h100-intro.is-docking .t4h100-controls,.t4h100-intro.is-docking .t4h100-pointer{opacity:0!important;}
+body.t4h100-logo-flying .site-head .t4h100-brand-image{visibility:hidden!important;}
+
+/* v10: the logo-only brand does not need the removed company-name width. */
+@media(min-width:1241px){body.t4-refined .spt .site-head .brand.t4h100-brand{width:180px!important;flex:0 0 180px!important;}}

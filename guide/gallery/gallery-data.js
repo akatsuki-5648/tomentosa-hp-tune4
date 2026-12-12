@@ -25,9 +25,9 @@ window.KKG_UI = {
 };
 /* 植林の予定（本数の帯） */
 window.KKG_PLAN = [
-  {done:true, name:{ja:"第一期", en:"Phase 1"}, n:1000, when:{ja:"2026年11月6日 完了", en:"Completed 6 Nov 2026"}},
-  {name:{ja:"第二期", en:"Phase 2"}, n:4000, when:{ja:"2027年3月 予定", en:"Planned Mar 2027"}, sum:{ja:"累計 5,000本", en:"5,000 in total"}},
-  {name:{ja:"秋", en:"Autumn"}, n:2000, when:{ja:"2027年秋 予定", en:"Planned autumn 2027"}, sum:{ja:"累計 7,000本", en:"7,000 in total"}}
+  {done:true, name:{ja:"試験植林", en:"Trial planting"}, n:1000, when:{ja:"2026年11月6日 完了", en:"Completed 6 Nov 2026"}},
+  {name:{ja:"第一期", en:"Phase 1"}, n:4000, when:{ja:"2027年3月 予定", en:"Planned Mar 2027"}, sum:{ja:"累計 5,000本", en:"5,000 in total"}},
+  {name:{ja:"第二期", en:"Phase 2"}, n:2000, when:{ja:"2027年秋 予定", en:"Planned autumn 2027"}, sum:{ja:"累計 7,000本", en:"7,000 in total"}}
 ];
 /* プロジェクトの歩み（go＝押すとその写真の組へ） */
 window.KKG_STEPS = [
@@ -37,20 +37,20 @@ window.KKG_STEPS = [
   {when:{ja:"2025年", en:"2025"}, what:{ja:"既存木の伐採完了", en:"Existing trees felled"}},
   {when:{ja:"2026年", en:"2026"}, what:{ja:"地拵え（植栽に向けた地面整備）", en:"Ground preparation for planting"}},
   {when:{ja:"2026年10月26日", en:"26 Oct 2026"}, what:{ja:"植林開始", en:"Planting begins"}, go:0},
-  {now:true, when:{ja:"2026年11月6日", en:"6 Nov 2026"}, what:{ja:"第一期 1,000本 植林完了", en:"Phase 1: 1,000 trees planted"}, go:0},
-  {when:{ja:"2027年3月", en:"Mar 2027"}, what:{ja:"第二期 4,000本 予定（累計 5,000本）", en:"Phase 2: 4,000 trees planned (5,000 in total)"}},
-  {when:{ja:"2027年秋", en:"Autumn 2027"}, what:{ja:"2,000本 予定（累計 7,000本）", en:"2,000 trees planned (7,000 in total)"}},
+  {now:true, when:{ja:"2026年11月6日", en:"6 Nov 2026"}, what:{ja:"試験植林 1,000本 植林完了", en:"Trial planting: 1,000 trees planted"}, go:0},
+  {when:{ja:"2027年3月", en:"Mar 2027"}, what:{ja:"第一期 4,000本 予定（累計 5,000本）", en:"Phase 1: 4,000 trees planned (5,000 in total)"}},
+  {when:{ja:"2027年秋", en:"Autumn 2027"}, what:{ja:"第二期 2,000本 予定（累計 7,000本）", en:"Phase 2: 2,000 trees planned (7,000 in total)"}},
   {when:{ja:"2031年", en:"2031"}, what:{ja:"初回収穫の予定", en:"First harvest planned"}}
 ];
 window.KKG = [
 {
   id:"project", plan:true, chip:{ja:"植林の進み具合", en:"Planting progress"},
   kicker:{ja:"奈良県 御杖村｜植林プロジェクト", en:"Mitsue, Nara | Planting project"},
-  title:{ja:"第一期植林 1,000本 完了", en:"Phase 1: 1,000 trees planted"},
-  lead:{ja:"伐採と地拵えを終えた斜面に、苗を一本ずつ植えました。苗はすべて、獣から守る網の防護筒の中で育っています。2026年10月26日に植林を始め、11月6日に第一期の1,000本を植え終えました。",
+  title:{ja:"試験植林 1,000本 完了", en:"Trial planting: 1,000 trees planted"},
+  lead:{ja:"伐採と地拵えを終えた斜面に、苗を一本ずつ植えました。苗はすべて、獣から守る網の防護筒の中で育っています。2026年10月26日に植林を始め、11月6日に試験植林の1,000本を植え終えました。",
         en:"On slopes that had been felled and prepared, we planted the seedlings one by one. Every seedling grows inside a mesh guard that protects it from animals. Planting began on 26 October 2026, and the first 1,000 trees were in the ground on 6 November."},
   groups:[
-    {label:{ja:"第一期植林　第一弾", en:"Phase 1 planting — set 1"}, items:[
+    {label:{ja:"試験植林　第一弾", en:"Trial planting — set 1"}, items:[
       {f:"p1-01", cap:{ja:"防護筒の中で、苗が葉を広げています", en:"A seedling spreading its leaves inside the guard"}},
       {f:"p1-02", cap:{ja:"植え付けの作業", en:"Planting work"}},
       {f:"p1-03", cap:{ja:"集落から見た植栽地", en:"The planted slope seen from the village"}},
@@ -68,7 +68,7 @@ window.KKG = [
       {f:"p1-15", cap:{ja:"切り株の残る斜面", en:"A slope with stumps remaining"}},
       {f:"p1-16", cap:{ja:"斜面の上の防護筒", en:"Guards on the slope above"}}
     ]},
-    {label:{ja:"第一期植林　第二弾", en:"Phase 1 planting — set 2"}, items:[
+    {label:{ja:"試験植林　第二弾", en:"Trial planting — set 2"}, items:[
       {f:"p1-b01", cap:{ja:"作業道と杉林の際の植栽地", en:"Planted ground by the work road and the cedar forest"}},
       {f:"p1-b02", cap:{ja:"切り株の並ぶ斜面", en:"A slope lined with stumps"}},
       {f:"p1-b03", cap:{ja:"防護筒と杉林", en:"Guards and the cedar forest"}},
