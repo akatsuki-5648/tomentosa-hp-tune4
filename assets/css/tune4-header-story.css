@@ -86,3 +86,6 @@ body.t4-direct-ready.t4-refined .spt .site-head .brand.t4h100-brand .t4h100-bran
 
 /* Keep all film compositing inside the image stack, below the fixed reading plane. */
 body.t4-refined .spt .t-hero-ph{isolation:isolate;z-index:0;}
+
+/* Parent opacity also gates children with their own explicit visibility. */
+@media(scripting:enabled){body.t4-refined:not(.t4h100-site-ready) .spt[data-page=top] .t-hero-ph{opacity:0!important;}}
