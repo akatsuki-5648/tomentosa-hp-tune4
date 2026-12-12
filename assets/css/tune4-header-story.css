@@ -66,3 +66,23 @@ body.t4h100-logo-flying .site-head .t4h100-brand-image{visibility:hidden!importa
 
 /* v10: the logo-only brand does not need the removed company-name width. */
 @media(min-width:1241px){body.t4-refined .spt .site-head .brand.t4h100-brand{width:180px!important;flex:0 0 180px!important;}}
+
+/* v11: a neutral brand stage; environmental frames and photos begin only after arrival. */
+body.t4-refined .spt>.t4h100-intro.spt-logo-portal{background:radial-gradient(ellipse at 46% 48%,#332a30 0%,#151116 58%,#0b0a0d 100%)!important;}
+body.t4-refined .spt>.t4h100-intro .spt-layers43{background:transparent!important;}
+body.t4-refined .spt>.t4h100-intro .spt-layers43__background{display:none!important;visibility:hidden!important;opacity:0!important;}
+body.t4-refined .spt>.t4h100-intro .spt-layers43__veil{background:radial-gradient(ellipse at center,#aa917510,transparent 66%);}
+body.t4-refined .spt>.t4h100-intro .t4h100-intro-poster{opacity:0!important;visibility:hidden!important;}
+body.t4-refined .spt>.t4h100-intro.is-docking{background:linear-gradient(to bottom,transparent 0 var(--t4-entry-head,88px),#151116 var(--t4-entry-head,88px) 100%)!important;}
+@media(scripting:enabled){body.t4-refined:not(.t4h100-site-ready) .spt[data-page=top] .t-hero-ph{visibility:hidden!important;}}
+body.t4-refined main[data-t4h100-focus]:focus{outline:none!important;box-shadow:none!important;}
+body.t4-refined .spt .site-head .brand.t4h100-brand .t4h100-brand-image{width:176px!important;height:auto!important;max-height:76px!important;}
+body.t4-direct-ready.t4-refined .spt.t4-refined-root .site-head .brand.t4h100-brand{flex-basis:136px!important;width:136px!important;max-width:136px!important;}
+body.t4-direct-ready.t4-refined .spt .site-head .brand.t4h100-brand .t4h100-brand-image{width:132px!important;height:auto!important;max-height:60px!important;}
+@media(max-width:360px){body.t4-direct-ready.t4-refined .spt.t4-refined-root .site-head .brand.t4h100-brand{flex-basis:128px!important;width:128px!important;max-width:128px!important;}body.t4-direct-ready.t4-refined .spt .site-head .brand.t4h100-brand .t4h100-brand-image{width:128px!important;}}
+.t4-scene-transition{position:absolute!important;inset:0!important;z-index:6!important;display:none!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;pointer-events:none!important;}
+.t4-scene-transition.is-active{display:block!important;}
+@media(prefers-reduced-motion:reduce){.t4-scene-transition{display:none!important;}}
+
+/* Keep all film compositing inside the image stack, below the fixed reading plane. */
+body.t4-refined .spt .t-hero-ph{isolation:isolate;z-index:0;}
