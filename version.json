@@ -1,9 +1,9 @@
 {
-  "snapshot": "TUNE4-review-20261212-realflower-v18-checkpoint",
-  "recordedAt": "2026-12-12 18:04:06 JST",
-  "status": "本人のGITIN指示による先行確認版。全頁のスマホNativeは継続。",
+  "snapshot": "TUNE4-review-20261212-modern-transitions-v19",
+  "recordedAt": "2026-12-12 18:27:49 JST",
+  "status": "ヘッダー5場面の限定Native確認版。全頁スマホと花の別案は継続",
   "versions": {
-    "header": "2026.12.12.18",
+    "header": "2026.12.12.19",
     "text": "2026.12.12.12",
     "navigation": "API12/CSS03",
     "growth": "11",
@@ -12,7 +12,7 @@
     "sectionScenes": "JS02/CSS03",
     "sideBands": "01",
     "directNavigation": "2026.12.12.04",
-    "sceneTransitions": "2026.12.12.02",
+    "sceneTransitions": "2026.12.12.04 / WebGL",
     "symbol": "実花色v18 / 同じ形・向き・204frame"
   },
   "pending": [
@@ -21,21 +21,57 @@
     "問い合わせ送信処理"
   ],
   "verificationScope": "Nativeの特定場面と操作。状態/通知と目視を分離。全フレーム/全端末/全操作の完了ではない。",
-  "updatedAt": "2026-12-12 14:31:00 JST",
-  "baseline": "f467e6b1894641d9ae480d6f1dabf300aa114b27",
+  "updatedAt": "2026-12-12 18:27:49 JST",
+  "baseline": "c6c206e135d5e9d2271b111590cacb4347663178",
   "update": {
     "scope": [
-      "保存された実花7写真の目視から筒の藤/口のクリーム/のどの紫斑を分ける",
-      "元の形/生長の204frameを保持",
-      "演出/ナビ/フッターと16・32・48等のタブアイコンを同じ色付きシンボルへ",
-      "62HTMLのheadとTUNE4用WPサイトアイコン接続。main本文は不変"
+      [
+        "0→1",
+        "rise",
+        "苗の縦の生長を樹冠へ渡す、奥行きと上昇面",
+        760
+      ],
+      [
+        "1→2",
+        "horizon",
+        "樹冠から乾燥地の水平線を中央から開く",
+        880
+      ],
+      [
+        "2→3",
+        "oblique",
+        "一枚の斜面で排煙へ切れよく渡す",
+        660
+      ],
+      [
+        "3→4",
+        "current",
+        "横流れの屈折を小さく使い水面へ",
+        840
+      ],
+      [
+        "4→0",
+        "focus",
+        "苗の位置を焦点に、輝度を使う柔らかな開口",
+        900
+      ]
     ],
-    "native": "390幅の生長途中停止/再開/自然到着/本文/ナビ/フッターと販売頁icon入口。全48頁の確認完了ではない。",
+    "native": {
+      "PC": "1280×720指定、返却画像1265×712の5境界を全て目視。読み面は同じrect",
+      "SP390": "390×720/touch1/coarse、返却375×692の5境界を全て目視。実端末ではない",
+      "SP320": "320×720/touch1/coarse、最終FX04のriseを目視。返却305×686。停止650msでpaint6/upload7が変わらず",
+      "naturalCycle": "7.30秒への初期化後33.705秒の連続走行。1,2,3,4,0の5境界すべてarrived。334観測原形と11状態変化を別ファイルへ。全フレームの目視ではない",
+      "entry": "PC自然終了:navLogoArrived15159.5ms→backgroundStarted15865.9ms。SP390実SKIP:7748.3→8480.1ms。導入中は背景time0/paused/hero hiddenとopacity0",
+      "photos": "LAB0/FIELD1/FLOWER2/MOVIEの実clickとpressed1件、3写真の到着実画面を目視。photo入力のlocatorがY281へ自動スクロールしたことは本文位置不変と扱わない",
+      "stop": "実全体停止でfilmPausedtrue/FXnone。reduce emulationで同じ。OS設定は不操作",
+      "nav": "追従navの問い合わせを実click→contact到着、H1お問い合わせ/main.inertfalse/無音。送信操作なし"
+    },
     "pending": [
-      "全48頁のスマホ演出/本文/下層のNative照合と修正を続行",
-      "現行を維持した花の向き/微細面の別案はこのGit保存後に試す",
-      "タブ枠内のNative表示確認の追補",
-      "実WP/PHP/実端末/Safari"
+      "実端末/iOS/Safari",
+      "WebGL非提供・context喪失の実環境動作",
+      "全48頁Nativeの継続部分",
+      "花の向き/微細面の別案の採用",
+      "公開配信v19のNative確認はGit後"
     ]
   },
   "priorSnapshotRecordedAt": "2026-12-12 13:30:43 JST"
