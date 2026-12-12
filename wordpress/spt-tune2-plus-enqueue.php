@@ -9,7 +9,19 @@ add_action('spt_tune2_after_enqueue', function ($version) {
 }, 20);
 // BEGIN SPT_BLENDER_LOGO_STORY
 add_action('spt_tune2_after_enqueue', function ($version) {
-    wp_enqueue_style('spt-blender-logo-story', home_url('/assets/css/tune4-header-story.css'), array('spt-tune2-visual'), '916e0d27f83a');
-    wp_enqueue_script('spt-blender-logo-story', home_url('/assets/js/tune4-header-story.js'), array('spt-tune2-visual'), '0d963392ba3e', true);
+    wp_enqueue_style('spt-blender-logo-story', home_url('/assets/css/tune4-header-story.css'), array('spt-tune2-visual'), 'c3b488081146');
+    wp_enqueue_script('spt-blender-logo-story', home_url('/assets/js/tune4-header-story.js'), array('spt-tune2-visual'), '3600397b8ea6', true);
 }, 30);
 // END SPT_BLENDER_LOGO_STORY
+
+// BEGIN SPT_TUNE4_REALFLOWER_ICON
+// Only the pages that invoke the TUNE4 enqueue action receive this icon filter.
+add_action('spt_tune2_after_enqueue', function ($version) {
+    add_filter('get_site_icon_url', function ($url, $size, $blog_id) {
+        $sizes = array(16, 32, 48, 64, 180, 192, 512);
+        $chosen = 512;
+        foreach ($sizes as $candidate) { if ((int) $size <= $candidate) { $chosen = $candidate; break; } }
+        return home_url('/assets/brand/header100/tune4-realflower-icon-' . $chosen . '-v18.png');
+    }, 10, 3);
+}, 5);
+// END SPT_TUNE4_REALFLOWER_ICON

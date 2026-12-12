@@ -142,3 +142,6 @@ body.t4-direct-ready .t4-direct-rail,body.t4-direct-bridge .t4-direct-brand{back
 
 /* Match the narrow rail scrollbar to the dark smoke without adding another surface. */
 body.t4-direct-ready .t4-direct-track{scrollbar-color:#cfc1d9 #ffffff12;}body.t4-direct-ready .t4-direct-track::-webkit-scrollbar-thumb{background:#cfc1d9;}
+
+/* v18: actual flower colours in the primary footer symbol; keep its inherited box. */
+body.t4-refined .spt img.t2-footer-symbol.t4-realflower-symbol{filter:none!important;}

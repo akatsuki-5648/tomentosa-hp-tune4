@@ -1,9 +1,9 @@
 {
-  "snapshot": "TUNE4-review-20261212-face-only-white-v17",
-  "recordedAt": "2026-12-12 16:32:35 JST",
-  "status": "確認用スナップショット・制作継続",
+  "snapshot": "TUNE4-review-20261212-realflower-v18-checkpoint",
+  "recordedAt": "2026-12-12 18:04:06 JST",
+  "status": "本人のGITIN指示による先行確認版。全頁のスマホNativeは継続。",
   "versions": {
-    "header": "2026.12.12.17",
+    "header": "2026.12.12.18",
     "text": "2026.12.12.12",
     "navigation": "API12/CSS03",
     "growth": "11",
@@ -12,7 +12,8 @@
     "sectionScenes": "JS02/CSS03",
     "sideBands": "01",
     "directNavigation": "2026.12.12.04",
-    "sceneTransitions": "2026.12.12.02"
+    "sceneTransitions": "2026.12.12.02",
+    "symbol": "実花色v18 / 同じ形・向き・204frame"
   },
   "pending": [
     "実WordPress/PHP",
@@ -21,24 +22,21 @@
   ],
   "verificationScope": "Nativeの特定場面と操作。状態/通知と目視を分離。全フレーム/全端末/全操作の完了ではない。",
   "updatedAt": "2026-12-12 14:31:00 JST",
-  "baseline": "5888f1b2bbf3413fcbb0a1f974d3254404d417c7",
+  "baseline": "f467e6b1894641d9ae480d6f1dabf300aa114b27",
   "update": {
     "scope": [
-      "濃色#26212cスモーク.64と白抜きナビ、スクロール後も同じ白。",
-      "SANSEI/株式会社/パウロウニア・トメントサの内側だけ白。縁/側面/筆書きは元v13、演出とナビを同じ文字面へ。",
-      "右下社名と軽い影",
-      "同一映像4秒/36秒の白黒比較",
-      "狭幅では映像下端で本文/操作を保持",
-      "白台座/枠を外し細い紫縁でロゴを分ける"
+      "保存された実花7写真の目視から筒の藤/口のクリーム/のどの紫斑を分ける",
+      "元の形/生長の204frameを保持",
+      "演出/ナビ/フッターと16・32・48等のタブアイコンを同じ色付きシンボルへ",
+      "62HTMLのheadとTUNE4用WPサイトアイコン接続。main本文は不変"
     ],
-    "comparison": "verification/v12-ink-comparison.html（社名の白黒比較はv13の同条件原画像を保持。ナビ単色化前）",
-    "limitations": [
-      "実端末/WP/Safari未確認",
-      "書体は端末の楷書/教科書/明朝フォントへフォールバック"
-    ],
-    "navCss": "916e0d27f83a",
-    "navLogo": "assets/brand/header100/logo-face-white-nav-v17.png",
-    "introFront": "assets/brand/header100/media43/front-face-white-v17.png"
+    "native": "390幅の生長途中停止/再開/自然到着/本文/ナビ/フッターと販売頁icon入口。全48頁の確認完了ではない。",
+    "pending": [
+      "全48頁のスマホ演出/本文/下層のNative照合と修正を続行",
+      "現行を維持した花の向き/微細面の別案はこのGit保存後に試す",
+      "タブ枠内のNative表示確認の追補",
+      "実WP/PHP/実端末/Safari"
+    ]
   },
   "priorSnapshotRecordedAt": "2026-12-12 13:30:43 JST"
 }
