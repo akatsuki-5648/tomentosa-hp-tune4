@@ -9,7 +9,7 @@ add_action('spt_tune2_after_enqueue', function ($version) {
 }, 20);
 // BEGIN SPT_BLENDER_LOGO_STORY
 add_action('spt_tune2_after_enqueue', function ($version) {
-    wp_enqueue_style('spt-blender-logo-story', home_url('/assets/css/tune4-header-story.css'), array('spt-tune2-visual'), 'b29c8fe46411');
+    wp_enqueue_style('spt-blender-logo-story', home_url('/assets/css/tune4-header-story.css'), array('spt-tune2-visual'), '273a31482a34');
     wp_enqueue_script('spt-blender-logo-story', home_url('/assets/js/tune4-header-story.js'), array('spt-tune2-visual'), '484e26861724', true);
 }, 30);
 // END SPT_BLENDER_LOGO_STORY

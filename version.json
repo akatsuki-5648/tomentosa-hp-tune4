@@ -1,6 +1,6 @@
 {
-  "snapshot": "TUNE4-review-20261212-translucent-lockup",
-  "recordedAt": "2026-12-12 15:47:26 JST",
+  "snapshot": "TUNE4-review-20261212-solid-navigation-v14",
+  "recordedAt": "2026-12-12 16:02:11 JST",
   "status": "確認用スナップショット・制作継続",
   "versions": {
     "header": "2026.12.12.13",
@@ -21,21 +21,22 @@
   ],
   "verificationScope": "Nativeの特定場面と操作。状態/通知と目視を分離。全フレーム/全端末/全操作の完了ではない。",
   "updatedAt": "2026-12-12 14:31:00 JST",
-  "baseline": "11c66377573bc7dcad9307446abb0edd9b191c55",
+  "baseline": "6480d1d1ca9670c5c2d583c7f0782dca0f9c7696",
   "update": {
     "scope": [
-      "フッターの紫を透過.68/.80で重ねる主ナビ",
+      "主ナビを既存スクロール反転時の生成り単色#fcfaf7f2へ、文字を濃紫#352d3bへ逆反転",
       "照りのない濃紫SANSEI/左の終端シンボル",
       "右下社名と軽い影",
       "同一映像4秒/36秒の白黒比較",
       "狭幅では映像下端で本文/操作を保持",
       "白台座/枠を外し細い紫縁でロゴを分ける"
     ],
-    "comparison": "verification/v12-ink-comparison.html",
+    "comparison": "verification/v12-ink-comparison.html（社名の白黒比較はv13の同条件原画像を保持。ナビ単色化前）",
     "limitations": [
       "実端末/WP/Safari未確認",
       "書体は端末の楷書/教科書/明朝フォントへフォールバック"
-    ]
+    ],
+    "navCss": "273a31482a34"
   },
   "priorSnapshotRecordedAt": "2026-12-12 13:30:43 JST"
 }
