@@ -1,9 +1,9 @@
 {
-  "snapshot": "TUNE4-review-20261212-neutral-stage",
-  "recordedAt": "2026-12-12 15:08:01 JST",
+  "snapshot": "TUNE4-review-20261212-purple-lockup",
+  "recordedAt": "2026-12-12 15:40:37 JST",
   "status": "確認用スナップショット・制作継続",
   "versions": {
-    "header": "2026.12.12.11",
+    "header": "2026.12.12.12",
     "text": "2026.12.12.12",
     "navigation": "API12/CSS03",
     "growth": "11",
@@ -21,18 +21,19 @@
   ],
   "verificationScope": "Nativeの特定場面と操作。状態/通知と目視を分離。全フレーム/全端末/全操作の完了ではない。",
   "updatedAt": "2026-12-12 14:31:00 JST",
-  "baseline": "662288b6b04fc4bad33355c2782b3db963a7f120",
+  "baseline": "c0581fdb039f744e320560aafae8c3228a430ec1",
   "update": {
     "scope": [
-      "苗の静止画も導入完了後へ",
-      "別BlenderでSANSEI色を継承して拡大",
-      "背景5場面の異なる切替",
-      "見出しの囲いを出さない復帰"
+      "フッターと主ナビの紫色合わせ",
+      "照りのない濃紫SANSEI/左の終端シンボル",
+      "右下社名と軽い影",
+      "同一映像4秒/36秒の白黒比較",
+      "狭幅では映像下端で本文/操作を保持"
     ],
-    "sourceFixed": "review-20261212-logo-orderを保持",
+    "comparison": "verification/v12-ink-comparison.html",
     "limitations": [
-      "実WP/実端末/Safari未確認",
-      "本人の色味と演出の採用は別"
+      "実端末/WP/Safari未確認",
+      "書体は端末の楷書/教科書/明朝フォントへフォールバック"
     ]
   },
   "priorSnapshotRecordedAt": "2026-12-12 13:30:43 JST"
