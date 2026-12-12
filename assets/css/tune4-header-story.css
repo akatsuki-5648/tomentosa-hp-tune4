@@ -91,12 +91,12 @@ body.t4-refined .spt .t-hero-ph{isolation:isolate;z-index:0;}
 @media(scripting:enabled){body.t4-refined:not(.t4h100-site-ready) .spt[data-page=top] .t-hero-ph{opacity:0!important;}}
 
 /* v12: footer pigment, matte purple lockup, and a quiet company signature. */
-body.t4-refined .spt.t4-refined-root .site-head,body.t4-direct-ready.t4-refined .spt.t4-refined-root .site-head,body.t4-direct-ready .t4-direct-rail,body.t4-bridge-page .t4-site-bridge,body.t4-direct-bridge .t4-direct-brand{background:#fcfaf7f2!important;color:#352d3b!important;backdrop-filter:blur(18px)!important;}
-body.t4-refined .spt.t4-refined-root .site-head .gn-top{color:#352d3b!important;}
+body.t4-refined .spt.t4-refined-root .site-head,body.t4-direct-ready.t4-refined .spt.t4-refined-root .site-head,body.t4-direct-ready .t4-direct-rail,body.t4-bridge-page .t4-site-bridge,body.t4-direct-bridge .t4-direct-brand{background:rgba(252,250,247,.52)!important;color:#211827!important;backdrop-filter:blur(10px) saturate(.65)!important;-webkit-backdrop-filter:blur(10px) saturate(.65)!important;}
+body.t4-refined .spt.t4-refined-root .site-head .gn-top{color:#211827!important;}
 body.t4-refined .spt.t4-refined-root .site-head :is(.gn-ja,.gn-en){color:inherit!important;}
 body.t4-refined .spt .gn.t4-page-current>.gn-top,body.t4-refined .spt .gn-top:hover{background:#70568112!important;}
 body.t4-refined .spt .gn-top::after{background:#705681!important;}
-body.t4-direct-ready :is(.t4-direct-link,.t4-direct-en,.t4-direct-group-label,.t4-direct-logo-action){color:#352d3b!important;}
+body.t4-direct-ready :is(.t4-direct-link,.t4-direct-en,.t4-direct-group-label,.t4-direct-logo-action){color:#211827!important;}
 body.t4-direct-ready .t4-direct-link[aria-current=page]{background:#70568112!important;border-bottom-color:#705681!important;}
 body.t4-direct-ready .t4-direct-arrow{background:#eee5f3!important;color:#624674!important;}
 body.t4-direct-ready .t4-direct-arrow:disabled{background:#f4eff6!important;color:#ad9bb6!important;}
@@ -122,17 +122,20 @@ body.t4-refined .spt .t4h100-signature[data-ink=black]{color:#201925!important;t
 @media(max-width:700px){.t4h100-signature{right:16px;bottom:max(16px,env(safe-area-inset-bottom));max-width:calc(100% - 32px);font-size:14px!important;line-height:1.5!important;letter-spacing:.015em;}.t4h100-signature .company-en{display:block;}body.t4-refined .spt .t3-film-ui{flex-direction:row!important;flex-wrap:wrap!important;align-items:center!important;gap:12px!important;}body.t4-refined .spt .t3-scene-picks{flex-basis:100%;}body.t4-refined .spt .t4h100-replay{margin-left:auto!important;font-size:12px!important;}}
 
 /* The over-hero rule has one extra body class; replace that legacy green too. */
-html body.t4-refined.t4-over-hero .spt.t4-refined-root header.site-head,html body.t4-refined.t4-over-hero.t4-direct-ready .spt.t4-refined-root header.site-head{background:#fcfaf7f2!important;color:#352d3b!important;backdrop-filter:blur(18px)!important;}
+html body.t4-refined.t4-over-hero .spt.t4-refined-root header.site-head,html body.t4-refined.t4-over-hero.t4-direct-ready .spt.t4-refined-root header.site-head{background:rgba(252,250,247,.52)!important;color:#211827!important;backdrop-filter:blur(10px) saturate(.65)!important;-webkit-backdrop-filter:blur(10px) saturate(.65)!important;}
 
 /* Small screens place the signature at the film section edge, after its controls. */
 @media(max-width:700px){body.t4-refined .spt .t-hero{padding-bottom:88px!important;}body.t4-refined .spt .t4h100-signature{position:absolute!important;bottom:16px!important;right:16px!important;}}
 
 .t4h100-signature .company-ja>span{display:inline-block;white-space:nowrap;}
 
-/* v14: the existing scrolled paper/ink palette at all positions; no gradient or identity panel. */
-html body.t4-refined .spt.t4-refined-root header.site-head,html body.t4-refined.t4-over-hero .spt.t4-refined-root header.site-head,html body.t4-refined.t4-direct-ready .spt.t4-refined-root header.site-head,html body.t4-refined.t4-over-hero.t4-direct-ready .spt.t4-refined-root header.site-head,body.t4-direct-ready .t4-direct-rail,body.t4-bridge-page .t4-site-bridge,body.t4-direct-bridge .t4-direct-brand{background:#fcfaf7f2!important;color:#352d3b!important;backdrop-filter:blur(18px)!important;}
+/* v15: one translucent smoke surface, not an opaque paper panel. */
+html body.t4-refined .spt.t4-refined-root header.site-head,html body.t4-refined.t4-over-hero .spt.t4-refined-root header.site-head,html body.t4-refined.t4-direct-ready .spt.t4-refined-root header.site-head,html body.t4-refined.t4-over-hero.t4-direct-ready .spt.t4-refined-root header.site-head,body.t4-direct-ready .t4-direct-rail,body.t4-bridge-page .t4-site-bridge,body.t4-direct-bridge .t4-direct-brand{background:rgba(252,250,247,.52)!important;color:#211827!important;backdrop-filter:blur(10px) saturate(.65)!important;-webkit-backdrop-filter:blur(10px) saturate(.65)!important;}
 html body.t4-refined .spt.t4-refined-root .site-head .brand.t4h100-brand{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;}
 
 /* v14: reverse the light-on-dark controls together with the navigation text. */
 html body.t4-refined .spt.t4-refined-root header.site-head .head-cta,body.t4-direct-bridge .t4-direct-contact{background:#705681!important;color:#fff!important;border-color:#705681!important;}
-html body.t4-refined .spt.t4-refined-root header.site-head .t4h100-motion-proxy{background:transparent!important;color:#352d3b!important;border-color:#8b74944d!important;}
+html body.t4-refined .spt.t4-refined-root header.site-head .t4h100-motion-proxy{background:transparent!important;color:#211827!important;border-color:#8b74944d!important;}
+
+/* The rail and bridge brand sit inside the smoke host: do not stack a second film or blur. */
+body.t4-direct-ready .t4-direct-rail,body.t4-direct-bridge .t4-direct-brand{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;}
